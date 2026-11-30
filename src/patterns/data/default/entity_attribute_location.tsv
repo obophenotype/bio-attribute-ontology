@@ -4393,7 +4393,7 @@ OBA:2044311		PR:000029540	probable E3 ubiquitin-protein ligase HERC1	PATO:000007
 OBA:2044312		PR:000029547	high mobility group nucleosome-binding domain-containing protein 3	PATO:0000070	amount	UBERON:0001977	blood serum					https://orcid.org/0000-0001-8314-2140		level of high mobility group nucleosome-binding domain-containing protein 3 in blood serum
 OBA:2044313		PR:000029551	interferon-induced protein with tetratricopeptide repeats 2	PATO:0000070	amount	UBERON:0001977	blood serum					https://orcid.org/0000-0001-8314-2140		level of interferon-induced protein with tetratricopeptide repeats 2 in blood serum
 OBA:2044314		PR:000029552	interferon-induced protein with tetratricopeptide repeats 3	PATO:0000070	amount	UBERON:0001977	blood serum					https://orcid.org/0000-0001-8314-2140		level of interferon-induced protein with tetratricopeptide repeats 3 in blood serum
-OBA:2044315	amount of interferon alpha-1/13 in blood serum	PR:000029555	interferon alpha-1/13	PATO:0000070	amount	UBERON:0001977	blood serum					https://orcid.org/0000-0001-8314-2140		level of interferon alpha-1/13 in blood serum
+OBA:2044315		PR:000024938	interferon alpha	PATO:0000070	amount	UBERON:0001977	blood serum			amount of interferon alpha-1/13 in blood serum|level of interferon alpha-1/13 in blood serum		https://orcid.org/0000-0001-8314-2140		
 OBA:2044316		PR:000029571	BTB/POZ domain-containing protein KCTD15	PATO:0000070	amount	UBERON:0001977	blood serum					https://orcid.org/0000-0001-8314-2140		level of BTB/POZ domain-containing protein KCTD15 in blood serum
 OBA:2044317		PR:000029572	potassium channel regulatory protein	PATO:0000070	amount	UBERON:0001977	blood serum					https://orcid.org/0000-0001-8314-2140		level of potassium channel regulatory protein in blood serum
 OBA:2044318		PR:000029573	BTB/POZ domain-containing protein KCTD3	PATO:0000070	amount	UBERON:0001977	blood serum					https://orcid.org/0000-0001-8314-2140		level of BTB/POZ domain-containing protein KCTD3 in blood serum
@@ -9056,7 +9056,7 @@ OBA:2056643		PR:P01308	preproinsulin (human)	PATO:0000070	amount	UBERON:0001359	
 OBA:2056644		PR:P01344	insulin-like growth factor 2 (human)	PATO:0000070	amount	UBERON:0001359	cerebrospinal fluid				PMID:39528825	https://orcid.org/0000-0001-6757-4744		level of insulin-like growth factor 2 (human) in cerebrospinal fluid
 OBA:2056645		PR:P01374	lymphotoxin-alpha (human)	PATO:0000070	amount	UBERON:0001359	cerebrospinal fluid				PMID:39528825	https://orcid.org/0000-0001-6757-4744		level of lymphotoxin-alpha (human) in cerebrospinal fluid
 OBA:2056646		PR:P01375	tumor necrosis factor (human)	PATO:0000070	amount	UBERON:0001359	cerebrospinal fluid				PMID:39528825	https://orcid.org/0000-0001-6757-4744		level of tumor necrosis factor (human) in cerebrospinal fluid
-OBA:2056647	amount of interferon alpha-1/13 (human) in cerebrospinal fluid	PR:P01562	interferon alpha-1/13 (human)	PATO:0000070	amount	UBERON:0001359	cerebrospinal fluid				PMID:39528825	https://orcid.org/0000-0001-6757-4744		level of interferon alpha-1/13 (human) in cerebrospinal fluid
+OBA:2056647		PR:000024938	interferon alpha	PATO:0000070	amount	UBERON:0001359	cerebrospinal fluid			amount of interferon alpha-1/13 (human) in cerebrospinal fluid|level of interferon alpha-1/13 (human) in cerebrospinal fluid	PMID:39528825	https://orcid.org/0000-0001-6757-4744		
 OBA:2056648		PR:P01563	interferon alpha-2 (human)	PATO:0000070	amount	UBERON:0001359	cerebrospinal fluid				PMID:39528825	https://orcid.org/0000-0001-6757-4744		level of interferon alpha-2 (human) in cerebrospinal fluid
 OBA:2056649		PR:P01566	interferon alpha-10 (human)	PATO:0000070	amount	UBERON:0001359	cerebrospinal fluid				PMID:39528825	https://orcid.org/0000-0001-6757-4744		level of interferon alpha-10 (human) in cerebrospinal fluid
 OBA:2056650		PR:P01567	interferon alpha-7 (human)	PATO:0000070	amount	UBERON:0001359	cerebrospinal fluid				PMID:39528825	https://orcid.org/0000-0001-6757-4744		level of interferon alpha-7 (human) in cerebrospinal fluid
@@ -19032,7 +19032,7 @@ OBA:2104645	amount of probable E3 ubiquitin-protein ligase HERC1	PR:000029540	pr
 OBA:2104646	amount of high mobility group nucleosome-binding domain-containing protein 3	PR:000029547	high mobility group nucleosome-binding domain-containing protein 3	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2104647	amount of interferon-induced protein with tetratricopeptide repeats 2	PR:000029551	interferon-induced protein with tetratricopeptide repeats 2	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2104648	amount of interferon-induced protein with tetratricopeptide repeats 3	PR:000029552	interferon-induced protein with tetratricopeptide repeats 3	PATO:0000070	amount	UBERON:0001062	anatomical entity							
-OBA:2104649	amount of interferon alpha-1/13	PR:000029555	interferon alpha-1/13	PATO:0000070	amount	UBERON:0001062	anatomical entity							
+OBA:2104649	amount of interferon alpha	PR:000024938	interferon alpha	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2104650	amount of BTB/POZ domain-containing protein KCTD15	PR:000029571	BTB/POZ domain-containing protein KCTD15	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2104651	amount of potassium channel regulatory protein	PR:000029572	potassium channel regulatory protein	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2104652	amount of BTB/POZ domain-containing protein KCTD3	PR:000029573	BTB/POZ domain-containing protein KCTD3	PATO:0000070	amount	UBERON:0001062	anatomical entity							
@@ -21048,7 +21048,6 @@ OBA:2106665	amount of somatotropin	PR:000007968	somatotropin	PATO:0000070	amount
 OBA:2106666	amount of thyroglobulin	PR:000016283	thyroglobulin	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2106667	amount of VIP peptides	PR:000017299	VIP peptides	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2106668	amount of insulin-like growth factor 2	PR:000008942	insulin-like growth factor 2	PATO:0000070	amount	UBERON:0001062	anatomical entity							
-OBA:2106669	amount of interferon alpha-1/13 (human)	PR:P01562	interferon alpha-1/13 (human)	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2106670	amount of interferon alpha-2	PR:000008915	interferon alpha-2	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2106671	amount of interferon alpha-10	PR:000008911	interferon alpha-10	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2106672	amount of interferon alpha-7	PR:000008920	interferon alpha-7	PATO:0000070	amount	UBERON:0001062	anatomical entity							
