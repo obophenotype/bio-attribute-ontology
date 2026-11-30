@@ -135,5 +135,13 @@ Datatype: idrange:12
     EquivalentTo:
         xsd:integer[>= 2100000 , <= 2109999]           
 
+Datatype: idrange:14
+
+    Annotations:
+        allocatedto: "AI Agent"
+
+    EquivalentTo:
+        xsd:integer[>= 2110000 , <= 2119999]
+
 Datatype: xsd:integer
 Datatype: rdf:PlainLiteral
