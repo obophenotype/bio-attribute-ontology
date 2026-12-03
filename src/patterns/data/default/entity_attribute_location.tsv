@@ -186,7 +186,7 @@ OBA:VT0003065	hepatic copper amount	CHEBI:28694	copper atom	PATO:0000070	amount	
 OBA:VT0001807	blood immunoglobulin A amount	GO:0071746	IgA immunoglobulin complex, circulating	PATO:0000070	amount	UBERON:0000178	blood						
 OBA:VT0010545	blood adiponectin amount	PR:000003777	adiponectin	PATO:0000070	amount	UBERON:0000178	blood						
 OBA:VT0010878	blood bile acid amount	CHEBI:3098	bile acid	PATO:0000070	amount	UBERON:0000178	blood						
-OBA:VT0010677	glycated serum protein amount	PR:000037069	glycoprotein	PATO:0000070	amount	UBERON:0001977	serum						
+OBA:VT0010677	glycated serum protein amount	PR:000037069	glycoprotein	PATO:0000070	amount	UBERON:0001977	blood serum						
 OBA:VT0010648	muscle glycogen amount	CHEBI:28087	glycogen	PATO:0000070	amount	UBERON:0001134	skeletal muscle tissue						
 OBA:VT0008495	blood immunoglobulin G1 amount	PR:000050253	IgG1 heavy chain protein	PATO:0000070	amount	UBERON:0000178	blood						
 OBA:VT0002871	urine albumin amount	PR:000003918	albumin	PATO:0000070	amount	UBERON:0001088	urine						
@@ -204,45 +204,45 @@ OBA:VT0010476	blood glutamate dehydrogenase amount	GO:1990148	glutamate dehydrog
 OBA:VT0010540	urine creatinine amount	CHEBI:16737	creatinine	PATO:0000070	amount	UBERON:0001088	urine						
 OBA:VT0010714	milk zinc content	CHEBI:27363	zinc atom	PATO:0000070	amount	UBERON:0001913	milk						
 OBA:2050054	blood chromium amount	CHEBI:28073	chromium atom	PATO:0000070	amount	UBERON:0000178	blood						
-OBA:2050055	serum iron amount	CHEBI:18248	iron atom	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050056	serum homoarginine amount	CHEBI:24606	homoarginine	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050057	serum galactose-deficient IgA1 amount	PR:000050159	IgA1 immunoglobulin complex, circulating (human)	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050059	serum selenium amount	CHEBI:27568	selenium atom	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050060	serum dimethylarginine amount	CHEBI:86468	dimethylarginine	PATO:0000070	amount	UBERON:0001977	serum						
+OBA:2050055	serum iron amount	CHEBI:18248	iron atom	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050056	serum homoarginine amount	CHEBI:24606	homoarginine	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050057	serum galactose-deficient IgA1 amount	PR:000050159	IgA1 immunoglobulin complex, circulating (human)	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050059	serum selenium amount	CHEBI:27568	selenium atom	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050060	serum dimethylarginine amount	CHEBI:86468	dimethylarginine	PATO:0000070	amount	UBERON:0001977	blood serum						
 OBA:2050061	blood manganese amount	CHEBI:18291	manganese atom	PATO:0000070	amount	UBERON:0000178	blood						
-OBA:2050062	serum alanine aminotransferase amount	PR:000050219	alanine aminotransferase	PATO:0000070	amount	UBERON:0001977	serum						
+OBA:2050062	serum alanine aminotransferase amount	PR:000050219	alanine aminotransferase	PATO:0000070	amount	UBERON:0001977	blood serum						
 OBA:2050063	blood aluminium amount	CHEBI:28984	aluminium atom	PATO:0000070	amount	UBERON:0000178	blood						
 OBA:2050064	blood nickel amount	CHEBI:28112	nickel atom	PATO:0000070	amount	UBERON:0000178	blood						
-OBA:2050065	serum urea amount	CHEBI:16199	urea	PATO:0000070	amount	UBERON:0001977	serum						
+OBA:2050065	serum urea amount	CHEBI:16199	urea	PATO:0000070	amount	UBERON:0001977	blood serum						
 OBA:2050066	blood molybdenum amount	CHEBI:28685	molybdenum atom	PATO:0000070	amount	UBERON:0000178	blood						
 OBA:2050067	blood cadmium amount	CHEBI:22977	cadmium atom	PATO:0000070	amount	UBERON:0000178	blood						
-OBA:2050068	serum albumin amount	PR:000003918	albumin	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050070	serum IgM amount	GO:0071754	IgM immunoglobulin complex, circulating	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050071	serum protein amount	CHEBI:36080	protein	PATO:0000070	amount	UBERON:0001977	serum					https://orcid.org/0000-0001-6757-4744|https://orcid.org/0000-0001-8314-2140	
+OBA:2050068	serum albumin amount	PR:000003918	albumin	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050070	serum IgM amount	GO:0071754	IgM immunoglobulin complex, circulating	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050071	serum protein amount	CHEBI:36080	protein	PATO:0000070	amount	UBERON:0001977	blood serum					https://orcid.org/0000-0001-6757-4744|https://orcid.org/0000-0001-8314-2140	
 OBA:2050072	blood zinc amount	CHEBI:27363	zinc atom	PATO:0000070	amount	UBERON:0000178	blood						
-OBA:2050073	serum ceruloplasmin amount	PR:000005794	ceruloplasmin	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050074	serum IgA amount	GO:0071746	IgA immunoglobulin complex, circulating	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050075	serum alpha-1-antitrypsin amount	PR:000014678	alpha-1-antitrypsin	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050076	serum zinc amount	CHEBI:27363	zinc atom	PATO:0000070	amount	UBERON:0001977	serum						
+OBA:2050073	serum ceruloplasmin amount	PR:000005794	ceruloplasmin	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050074	serum IgA amount	GO:0071746	IgA immunoglobulin complex, circulating	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050075	serum alpha-1-antitrypsin amount	PR:000014678	alpha-1-antitrypsin	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050076	serum zinc amount	CHEBI:27363	zinc atom	PATO:0000070	amount	UBERON:0001977	blood serum						
 OBA:2050077	blood cobalt amount	CHEBI:27638	cobalt atom	PATO:0000070	amount	UBERON:0000178	blood						
-OBA:2050079	serum immunoglobulin amount	GO:0019814	immunoglobulin complex	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050080	serum VEFGR2 concentration amount	PR:000002112	vascular endothelial growth factor receptor 2	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050082	serum ST2 amount	PR:000008994	interleukin-1 receptor-like 1	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050083	serum amyloid A-1 protein amount	PR:000030460	primate-type serum amyloid A-1 protein	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050084	serum IgE amount	GO:0071743	IgE immunoglobulin complex, circulating	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050085	serum IgG amount	GO:0071736	IgG immunoglobulin complex, circulating	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050086	serum clozapine amount	CHEBI:3766	clozapine	PATO:0000070	amount	UBERON:0001977	serum						
+OBA:2050079	serum immunoglobulin amount	GO:0019814	immunoglobulin complex	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050080	serum VEFGR2 concentration amount	PR:000002112	vascular endothelial growth factor receptor 2	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050082	serum ST2 amount	PR:000008994	interleukin-1 receptor-like 1	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050083	serum amyloid A-1 protein amount	PR:000030460	primate-type serum amyloid A-1 protein	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050084	serum IgE amount	GO:0071743	IgE immunoglobulin complex, circulating	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050085	serum IgG amount	GO:0071736	IgG immunoglobulin complex, circulating	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050086	serum clozapine amount	CHEBI:3766	clozapine	PATO:0000070	amount	UBERON:0001977	blood serum						
 OBA:2050087	blood lead amount	CHEBI:25016	lead atom	PATO:0000070	amount	UBERON:0000178	blood						
 OBA:2050088	blood mercury amount	CHEBI:25195	mercury atom	PATO:0000070	amount	UBERON:0000178	blood						
-OBA:2050089	serum hepcidin amount	PR:000008438	hepcidin	PATO:0000070	amount	UBERON:0001977	serum						
-OBA:2050090	serum amyloid P-component amount	PR:000004126	serum amyloid P-component	PATO:0000070	amount	UBERON:0001977	serum						
+OBA:2050089	serum hepcidin amount	PR:000008438	hepcidin	PATO:0000070	amount	UBERON:0001977	blood serum						
+OBA:2050090	serum amyloid P-component amount	PR:000004126	serum amyloid P-component	PATO:0000070	amount	UBERON:0001977	blood serum						
 OBA:2050091	blood toxic metal amount	CHEBI:33521	metal atom	PATO:0000070	amount	UBERON:0000178	blood						
-OBA:2050093	serum N-desmethylclozapine amount	CHEBI:64050	N-desmethylclozapine	PATO:0000070	amount	UBERON:0001977	serum						
+OBA:2050093	serum N-desmethylclozapine amount	CHEBI:64050	N-desmethylclozapine	PATO:0000070	amount	UBERON:0001977	blood serum						
 OBA:2050094	blood sodium bicarbonate amount	CHEBI:32139	sodium hydrogencarbonate	PATO:0000070	amount	UBERON:0000178	blood						
 OBA:2050095	urine potassium amount	CHEBI:26216	potassium atom	PATO:0000070	amount	UBERON:0001088	urine						
-OBA:2050096	serum creatinine amount	CHEBI:16737	creatinine	PATO:0000070	amount	UBERON:0001977	serum						
+OBA:2050096	serum creatinine amount	CHEBI:16737	creatinine	PATO:0000070	amount	UBERON:0001977	blood serum						
 OBA:2020003	chemical in blood amount	CHEBI:24431	chemical entity	PATO:0000070	amount	UBERON:0000178	blood						
-OBA:2020004	chemical in serum amount	CHEBI:24431	chemical entity	PATO:0000070	amount	UBERON:0001977	serum						
+OBA:2020004	chemical in serum amount	CHEBI:24431	chemical entity	PATO:0000070	amount	UBERON:0001977	blood serum						
 OBA:2020005	lysine in blood amount	CHEBI:25094	lysine	PATO:0000070	amount	UBERON:0000178	blood						
 OBA:2060176		CHEBI:25107	magnesium atom	PATO:0000070	amount	UBERON:0001088	urine						
 OBA:2050192	breast cancer anti-estrogen resistance protein 3 amount	PR:000004677	breast cancer anti-estrogen resistance protein 3	PATO:0000070	amount	UBERON:0001062	anatomical entity						
@@ -5333,9 +5333,9 @@ OBA:2050334		PR:000011439	neurturin 	PATO:0000070	amount	UBERON:0001969	blood pl
 OBA:2050335		PR:000001389	interleukin-33	PATO:0000070	amount	UBERON:0001969	blood plasma							level of interleukin-33 in blood plasma
 OBA:2050336	amount of T-cell differentiation antigen CD6 in blood plasma	PR:P30203	T-cell differentiation antigen CD6	PATO:0000070	amount	UBERON:0001969	blood plasma							level of T-cell differentiation antigen CD6 in blood plasma
 OBA:2050337		PR:000006994	eukaryotic translation initiation factor 4E-binding protein 1	PATO:0000070	amount	UBERON:0001969	blood plasma							level of eukaryotic translation initiation factor 4E-binding protein 1 in blood plasma
-OBA:2045206	amount of serum globulin type protein	CHEBI:166899	globulin type	PATO:0000070	amount	UBERON:0001977	serum	level of serum non-albumin protein|serum non-albumin protein amount				https://orcid.org/0000-0001-8314-2140		level of serum globulin type protein
-OBA:2045207	amount of serum albumin type protein	CHEBI:166964	albumin type	PATO:0000070	amount	UBERON:0001977	serum	serum albumin type protein amount				https://orcid.org/0000-0001-8314-2140		level of serum albumin type protein
-OBA:2045209		CHEBI:15891	taurine	PATO:0000070	amount	UBERON:0001977	serum					https://orcid.org/0000-0001-8314-2140		level of taurine in blood serum
+OBA:2045206	amount of serum globulin type protein	CHEBI:166899	globulin type	PATO:0000070	amount	UBERON:0001977	blood serum	level of serum non-albumin protein|serum non-albumin protein amount				https://orcid.org/0000-0001-8314-2140		level of serum globulin type protein
+OBA:2045207	amount of serum albumin type protein	CHEBI:166964	albumin type	PATO:0000070	amount	UBERON:0001977	blood serum	serum albumin type protein amount				https://orcid.org/0000-0001-8314-2140		level of serum albumin type protein
+OBA:2045209		CHEBI:15891	taurine	PATO:0000070	amount	UBERON:0001977	blood serum					https://orcid.org/0000-0001-8314-2140		level of taurine in blood serum
 OBA:2050349		PR:000001369	interleukin-12 subunit beta	PATO:0000070	amount	UBERON:0000178	blood	blood IL-12B amount				https://orcid.org/0000-0001-6757-4744		level of interleukin-12 subunit beta in blood
 OBA:2050338		CHEBI:61121	oxylipin	PATO:0000070	amount	UBERON:0001969	blood plasma				PMID:37057071	https://orcid.org/0000-0001-6757-4744		level of oxylipin in blood plasma
 OBA:2050339	amount of 14,15-dihydroxyeicosa-5,8,11-trienoic acid in blood plasma	CHEBI:63966	(5Z,8Z,11Z)-14,15-dihydroxyicosatrienoic acid	PATO:0000070	amount	UBERON:0001969	blood plasma	level of 14,15-DiHETrE in blood plasma			PMID:37057071	https://orcid.org/0000-0001-6757-4744		level of 14,15-dihydroxyeicosa-5,8,11-trienoic acid in blood plasma
@@ -22138,9 +22138,9 @@ OBA:2107766		SLM:000500355	Sterol ester (27:1/20:4)	PATO:0000070	amount	UBERON:0
 OBA:2107767		SLM:000500356	Sterol ester (27:1/20:3)	PATO:0000070	amount	UBERON:0000178	blood							
 OBA:2107768		SLM:000500357	Sterol ester (27:1/20:2)	PATO:0000070	amount	UBERON:0000178	blood							
 OBA:2107769		SLM:000500361	Sterol ester (27:1/22:6)	PATO:0000070	amount	UBERON:0000178	blood							
-OBA:2107770		LM:LMST03020077	26,26,26,27,27,27-hexafluoro-25-hydroxy-16,17,23,23,24,24-hexadehydrovitamin D3	PATO:0000070	amount	UBERON:0000178	blood							
-OBA:2107771		LM:LMPK12010207	Cyanidin 3,5-diglucoside (6'',6'''-malyl diester)	PATO:0000070	amount	UBERON:0000178	blood							
-OBA:2107772		LM:LMSP00000010	Cer(m18:1(4E)/24:1(15Z))	PATO:0000070	amount	UBERON:0000178	blood							
+OBA:2107770	amount of 26,26,26,27,27,27-hexafluoro-25-hydroxy-16,17,23,23,24,24-hexadehydrovitamin D3 in blood	LM:LMST03020077	26,26,26,27,27,27-hexafluoro-25-hydroxy-16,17,23,23,24,24-hexadehydrovitamin D3	PATO:0000070	amount	UBERON:0000178	blood							
+OBA:2107771	amount of Cyanidin 3,5-diglucoside (6'',6'''-malyl diester) in blood	LM:LMPK12010207	Cyanidin 3,5-diglucoside (6'',6'''-malyl diester)	PATO:0000070	amount	UBERON:0000178	blood							
+OBA:2107772	amount of Cer(m18:1(4E)/24:1(15Z)) in blood	LM:LMSP00000010	Cer(m18:1(4E)/24:1(15Z))	PATO:0000070	amount	UBERON:0000178	blood							
 OBA:2107773		CHEBI:167247	phosphatidylcholine 16:0_17:1	PATO:0000070	amount	UBERON:0000178	blood							
 OBA:2107774		CHEBI:15891	taurine	PATO:0000070	amount	UBERON:0000178	blood							
 OBA:2107775		CHEBI:61121	oxylipin	PATO:0000070	amount	UBERON:0000178	blood							
