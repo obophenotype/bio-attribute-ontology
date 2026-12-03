@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/oba/patterns/definitions.owl>
-<http://purl.obolibrary.org/obo/oba/releases/2026-11-30/patterns/definitions.owl>
-Annotation(owl:versionInfo "2026-11-30")
+<http://purl.obolibrary.org/obo/oba/releases/2026-12-03/patterns/definitions.owl>
+Annotation(owl:versionInfo "2026-12-03")
 
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_10033>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_10112>))
@@ -35696,7 +35696,6 @@ Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111149>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111150>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111151>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111152>))
-Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111153>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111154>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111155>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111156>))
@@ -44939,7 +44938,6 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PR_000020778>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000023540>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000024839>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000024845>))
-Declaration(Class(<http://purl.obolibrary.org/obo/PR_000024938>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000024939>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000025662>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000025670>))
@@ -337247,31 +337245,31 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2107769> "amount of Sterol ester (27:1/22:6) in blood")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2107769> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<https://swisslipids.org/rdf/SLM_000500361> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
 
-# Class: <http://purl.obolibrary.org/obo/OBA_2107770> (amount of (5z7e)-(3s)-262626272727-hexafluoro-910-seco-5710(19)16-cholestatetraen-23-yne-325-diol in blood)
+# Class: <http://purl.obolibrary.org/obo/OBA_2107770> (amount of 26,26,26,27,27,27-hexafluoro-25-hydroxy-16,17,23,23,24,24-hexadehydrovitamin D3 in blood)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2107770> "The amount of a (5z7e)-(3s)-262626272727-hexafluoro-910-seco-5710(19)16-cholestatetraen-23-yne-325-diol when measured in blood.")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107770> "(5z7e)-(3s)-262626272727-hexafluoro-910-seco-5710(19)16-cholestatetraen-23-yne-325-diol amount in blood")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107770> "blood (5z7e)-(3s)-262626272727-hexafluoro-910-seco-5710(19)16-cholestatetraen-23-yne-325-diol amount")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107770> "level of (5z7e)-(3s)-262626272727-hexafluoro-910-seco-5710(19)16-cholestatetraen-23-yne-325-diol in blood")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2107770> "amount of (5z7e)-(3s)-262626272727-hexafluoro-910-seco-5710(19)16-cholestatetraen-23-yne-325-diol in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107770> "level of 26,26,26,27,27,27-hexafluoro-25-hydroxy-16,17,23,23,24,24-hexadehydrovitamin D3 in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2107770> "amount of 26,26,26,27,27,27-hexafluoro-25-hydroxy-16,17,23,23,24,24-hexadehydrovitamin D3 in blood")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2107770> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<https://bioregistry.io/lipidmaps:LMST03020077> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
 
-# Class: <http://purl.obolibrary.org/obo/OBA_2107771> (amount of cyanidin 35-diglucoside (66-malyl diester) in blood)
+# Class: <http://purl.obolibrary.org/obo/OBA_2107771> (amount of Cyanidin 3,5-diglucoside (6'',6'''-malyl diester) in blood)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2107771> "The amount of a cyanidin 35-diglucoside (66-malyl diester) when measured in blood.")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107771> "blood cyanidin 35-diglucoside (66-malyl diester) amount")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107771> "cyanidin 35-diglucoside (66-malyl diester) amount in blood")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107771> "level of cyanidin 35-diglucoside (66-malyl diester) in blood")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2107771> "amount of cyanidin 35-diglucoside (66-malyl diester) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107771> "level of Cyanidin 3,5-diglucoside (6'',6'''-malyl diester) in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2107771> "amount of Cyanidin 3,5-diglucoside (6'',6'''-malyl diester) in blood")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2107771> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<https://bioregistry.io/lipidmaps:LMPK12010207> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
 
-# Class: <http://purl.obolibrary.org/obo/OBA_2107772> (amount of n-(15z-tetracosenoyl)-1-deoxysphing-4-enine in blood)
+# Class: <http://purl.obolibrary.org/obo/OBA_2107772> (amount of Cer(m18:1(4E)/24:1(15Z)) in blood)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2107772> "The amount of a n-(15z-tetracosenoyl)-1-deoxysphing-4-enine when measured in blood.")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107772> "blood n-(15z-tetracosenoyl)-1-deoxysphing-4-enine amount")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107772> "level of n-(15z-tetracosenoyl)-1-deoxysphing-4-enine in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107772> "level of Cer(m18:1(4E)/24:1(15Z)) in blood")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2107772> "n-(15z-tetracosenoyl)-1-deoxysphing-4-enine amount in blood")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2107772> "amount of n-(15z-tetracosenoyl)-1-deoxysphing-4-enine in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2107772> "amount of Cer(m18:1(4E)/24:1(15Z)) in blood")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2107772> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<https://bioregistry.io/lipidmaps:LMSP00000010> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
 
 # Class: <http://purl.obolibrary.org/obo/OBA_2107773> (amount of phosphatidylcholine 16:0_17:1 in blood)
@@ -367693,15 +367691,6 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111152> "level of interferon-induced protein with tetratricopeptide repeats 3 in blood")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111152> "amount of interferon-induced protein with tetratricopeptide repeats 3 in blood")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111152> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000029552> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
-
-# Class: <http://purl.obolibrary.org/obo/OBA_2111153> (amount of interferon alpha in blood)
-
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111153> "The amount of a interferon alpha when measured in blood.")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111153> "blood interferon alpha amount")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111153> "interferon alpha amount in blood")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111153> "level of interferon alpha in blood")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111153> "amount of interferon alpha in blood")
-EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111153> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000024938> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
 
 # Class: <http://purl.obolibrary.org/obo/OBA_2111154> (amount of BTB/POZ domain-containing protein KCTD15 in blood)
 
