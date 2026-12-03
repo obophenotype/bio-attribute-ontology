@@ -10,7 +10,7 @@ Instructions for AI agents editing OBA. Human-facing workflows are in `docs/edit
 - **Generated, never edit by hand**: `src/patterns/definitions.owl`, `src/ontology/imports/*_import.owl`, `src/ontology/components/*.owl`, and the release files in the repo root.
 - **Curated mappings**: `src/mappings/oba-efo.sssom.tsv`, `oba-vt.sssom.tsv`, `oba-loinc.sssom.tsv` and their `*-mapping-exclusions` files. Edit them in the repo like any other source file. The Google Sheets they were once synced from are retired; never edit or sync from them.
 - **Synonyms**: `src/templates/synonyms.tsv` (ROBOT template, built into `src/ontology/components/synonyms.owl`).
-- **ID ranges**: `src/ontology/oba-idranges.owl`. Agent work uses idrange:13, `OBA:2100000`–`OBA:2109999`.
+- **ID ranges**: `src/ontology/oba-idranges.owl`. Agent work uses idrange:13 and idrange:14, `OBA:2100000`–`OBA:2119999`.
 
 ## Finding terms
 
@@ -32,7 +32,7 @@ Instructions for AI agents editing OBA. Human-facing workflows are in `docs/edit
    - Prefer leaving `defined_class_name` empty so the pattern generates the label.
    - Use **species-neutral** PRO fillers (`PR:000…`, "translation product of the human X gene or a 1:1 ortholog thereof"), not `(human)` UniProt classes.
    - Amounts in body fluids: mint **blood-level** classes only, not separate serum/plasma classes, unless there is a concrete need for the split. Map serum/plasma measurements to the blood class.
-4. Pick IDs in idrange:13 after the highest one used on `master` **and** in open PRs (`gh pr list`, then check their diffs). Concurrent PRs have collided before.
+4. Pick IDs in idrange:13/14 after the highest one used on `master` **and** in open PRs (`gh pr list`, then check their diffs). Concurrent PRs have collided before.
 5. Check every filler is imported: `grep -c 'PR_000001393>' src/ontology/imports/merged_import.owl`. PRO and ChEBI come from slims (https://github.com/obophenotype/pro_obo_slim, https://github.com/obophenotype/chebi_obo_slim); if a filler is missing from the slim mirror, say so on the issue rather than working around it.
 6. Regenerate and test (see "Running ODK" below).
 
@@ -56,7 +56,7 @@ Instructions for AI agents editing OBA. Human-facing workflows are in `docs/edit
 ## Editing files
 
 - Some files use CRLF line endings (e.g. `oba-efo.sssom.tsv`). Edit in binary mode or with an editor that preserves them, and check `git diff --stat` before committing: a one-line change must not become a whole-file diff.
-- `src/ontology/imports/merged_import.owl` is ~52 MB, so pushes print GitHub's "larger than the recommended maximum file size of 50.00 MB" / GH001 warning. That is expected: do not flag it or propose LFS/CI changes below **85 MB** (GitHub hard-rejects at 100 MB). Check with `git cat-file -s HEAD:src/ontology/imports/merged_import.owl`.
+- `src/ontology/imports/merged_import.owl` (~52 MB) and `src/patterns/definitions.owl` (~58 MB) are over 50 MB, so pushes that change either print GitHub's "larger than the recommended maximum file size of 50.00 MB" / GH001 warning. That is expected: do not flag it or propose LFS/CI changes while the file is below **85 MB** (GitHub hard-rejects at 100 MB). Check with `git cat-file -s HEAD:src/ontology/imports/merged_import.owl` and `git cat-file -s HEAD:src/patterns/definitions.owl`.
 
 ## GitHub workflow
 
