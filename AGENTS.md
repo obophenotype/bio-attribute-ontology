@@ -56,7 +56,7 @@ Instructions for AI agents editing OBA. Human-facing workflows are in `docs/edit
 ## Editing files
 
 - Some files use CRLF line endings (e.g. `oba-efo.sssom.tsv`). Edit in binary mode or with an editor that preserves them, and check `git diff --stat` before committing: a one-line change must not become a whole-file diff.
-- `src/ontology/imports/merged_import.owl` is ~52 MB, so pushes print GitHub's "larger than the recommended maximum file size of 50.00 MB" / GH001 warning. That is expected: do not flag it or propose LFS/CI changes below **85 MB** (GitHub hard-rejects at 100 MB). Check with `git cat-file -s HEAD:src/ontology/imports/merged_import.owl`.
+- `src/ontology/imports/merged_import.owl` (~52 MB) and `src/patterns/definitions.owl` (~58 MB) are over 50 MB, so pushes that change either print GitHub's "larger than the recommended maximum file size of 50.00 MB" / GH001 warning. That is expected: do not flag it or propose LFS/CI changes while the file is below **85 MB** (GitHub hard-rejects at 100 MB). Check with `git cat-file -s HEAD:src/ontology/imports/merged_import.owl` and `git cat-file -s HEAD:src/patterns/definitions.owl`.
 
 ## GitHub workflow
 
