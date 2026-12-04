@@ -31,7 +31,7 @@ Instructions for AI agents editing OBA. Human-facing workflows are in `docs/edit
    - **Never use "level" in a label** (`level-in-label-violation.sparql`; see "Term label conventions" in `docs/editors-guide.md`). Use "amount of X in Y" / "X amount".
    - Prefer leaving `defined_class_name` empty so the pattern generates the label.
    - Use **species-neutral** PRO fillers (`PR:000…`, "translation product of the human X gene or a 1:1 ortholog thereof"), not `(human)` UniProt classes.
-   - Amounts in body fluids: mint **blood-level** classes only, not separate serum/plasma classes, unless there is a concrete need for the split. Map serum/plasma measurements to the blood class.
+   - Amounts in body fluids: mint **blood-level** classes only, not separate serum/plasma classes, unless there is a concrete need for the split. Map serum/plasma measurements to the blood class. Existing serum/plasma classes stay (#485); if you do mint a serum/plasma amount class, mint the blood class with it.
 4. Pick IDs in idrange:13/14 after the highest one used on `master` **and** in open PRs (`gh pr list`, then check their diffs). Concurrent PRs have collided before.
 5. Check every filler is imported: `grep -c 'PR_000001393>' src/ontology/imports/merged_import.owl`. PRO and ChEBI come from slims (https://github.com/obophenotype/pro_obo_slim, https://github.com/obophenotype/chebi_obo_slim); if a filler is missing from the slim mirror, say so on the issue rather than working around it.
 6. Regenerate and test (see "Running ODK" below).
