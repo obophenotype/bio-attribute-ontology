@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/oba/components/obsoletes.owl>
-<http://purl.obolibrary.org/obo/oba/releases/2026-10-10/components/obsoletes.owl>
-Annotation(owl:versionInfo "2026-10-10")
+<http://purl.obolibrary.org/obo/oba/releases/2026-12-03/components/obsoletes.owl>
+Annotation(owl:versionInfo "2026-12-03")
 
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_0000037>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_0000039>))
@@ -98,7 +98,9 @@ Declaration(Class(<http://purl.obolibrary.org/obo/OBA_1001041>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_1001042>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_1001043>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_1001044>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2044315>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2050081>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2056647>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2058599>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2060174>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2060175>))
@@ -656,12 +658,24 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0100001> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_1001044> "obsolete heart left ventricle mass")
 AnnotationAssertion(owl:deprecated <http://purl.obolibrary.org/obo/OBA_1001044> "true"^^xsd:boolean)
 
+# Class: <http://purl.obolibrary.org/obo/OBA_2044315> (obsolete amount of interferon alpha-1/13 in blood serum)
+
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/OBA_2044315> "Reason for obsoletion: the protein classes for interferon alpha-1/13 (PR:000029555, PR:P01562) were obsoleted in PRO with no replacement, and no current PRO class covers the human IFNA1/IFNA13 product. Consider OBA:2104649 (amount of interferon alpha). See https://github.com/obophenotype/bio-attribute-ontology/issues/487.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2044315> "obsolete amount of interferon alpha-1/13 in blood serum")
+AnnotationAssertion(owl:deprecated <http://purl.obolibrary.org/obo/OBA_2044315> "true"^^xsd:boolean)
+
 # Class: <http://purl.obolibrary.org/obo/OBA_2050081> (obsolete serum gamma-glutamyl transferase amount)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0100001> <http://purl.obolibrary.org/obo/OBA_2050081> <http://purl.obolibrary.org/obo/OBA_2045319>)
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/OBA_2050081> "Reason for obsoletion: a term with the same intended meaning already exists.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2050081> "obsolete serum gamma-glutamyl transferase amount")
 AnnotationAssertion(owl:deprecated <http://purl.obolibrary.org/obo/OBA_2050081> "true"^^xsd:boolean)
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2056647> (obsolete amount of interferon alpha-1/13 (human) in cerebrospinal fluid)
+
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/OBA_2056647> "Reason for obsoletion: the protein classes for interferon alpha-1/13 (PR:000029555, PR:P01562) were obsoleted in PRO with no replacement, and no current PRO class covers the human IFNA1/IFNA13 product. Consider OBA:2104649 (amount of interferon alpha). See https://github.com/obophenotype/bio-attribute-ontology/issues/487.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2056647> "obsolete amount of interferon alpha-1/13 (human) in cerebrospinal fluid")
+AnnotationAssertion(owl:deprecated <http://purl.obolibrary.org/obo/OBA_2056647> "true"^^xsd:boolean)
 
 # Class: <http://purl.obolibrary.org/obo/OBA_2058599> (obsolete amount of putative T-complex protein 10A homolog (human) in cerebrospinal fluid)
 
