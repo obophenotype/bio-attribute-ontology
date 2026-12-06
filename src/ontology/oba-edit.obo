@@ -1356,6 +1356,18 @@ id: OBA:2020004 ! chemical in serum amount
 is_a: OBA:0000001 ! biological attribute
 
 [Term]
+id: OBA:2044315
+name: amount of interferon alpha-1/13 in blood serum
+def: "The amount of interferon alpha-1/13 when measured in blood serum." []
+comment: The PRO classes for interferon alpha-1/13 (PR:000029555, PR:P01562) were obsoleted in PRO with no replacement, so this class has no logical definition and is placed in the hierarchy by hand. See https://github.com/obophenotype/bio-attribute-ontology/issues/487.
+synonym: "blood serum interferon alpha-1/13 amount" EXACT []
+synonym: "interferon alpha-1/13 amount in blood serum" EXACT []
+synonym: "level of interferon alpha-1/13 in blood serum" EXACT OMO:0003000 []
+is_a: OBA:2050071 ! serum protein amount
+is_a: OBA:2104649 ! amount of interferon alpha
+property_value: terms:contributor "https://orcid.org/0000-0001-8314-2140" xsd:string
+
+[Term]
 id: OBA:2044890
 name: amount of putative uncharacterized protein SLC66A1L (human) in blood serum
 def: "The amount of a putative uncharacterized protein SLC66A1L (human) when measured in blood serum." []
@@ -1364,6 +1376,18 @@ synonym: "level of putative uncharacterized protein SLC66A1L (human) in blood se
 synonym: "putative uncharacterized protein SLC66A1L (human) amount in blood serum" EXACT []
 is_a: OBA:2050071 ! serum protein amount
 property_value: terms:contributor "https://orcid.org/0000-0001-6677-8489" xsd:string
+
+[Term]
+id: OBA:2056647
+name: amount of interferon alpha-1/13 (human) in cerebrospinal fluid
+def: "The amount of interferon alpha-1/13 (human) when measured in cerebrospinal fluid." []
+comment: The PRO classes for interferon alpha-1/13 (PR:000029555, PR:P01562) were obsoleted in PRO with no replacement, so this class has no logical definition and is placed in the hierarchy by hand. See https://github.com/obophenotype/bio-attribute-ontology/issues/487.
+synonym: "cerebrospinal fluid interferon alpha-1/13 (human) amount" EXACT []
+synonym: "interferon alpha-1/13 (human) amount in cerebrospinal fluid" EXACT []
+synonym: "level of interferon alpha-1/13 (human) in cerebrospinal fluid" EXACT OMO:0003000 []
+xref: PMID:39528825
+is_a: OBA:2104649 ! amount of interferon alpha
+property_value: terms:contributor "https://orcid.org/0000-0001-6757-4744" xsd:string
 
 [Term]
 id: OBA:2045261 ! quality of life cycle
