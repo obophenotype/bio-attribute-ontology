@@ -22,6 +22,8 @@
 # synonym that clashes with another term's label or synonym is deliberately
 # left in place: ROBOT report then fails the build (duplicate_exact_synonym),
 # which is right, as such a clash means two terms should be merged.
+#
+# Step 11: delete exact synonyms that repeat the class's own label (#459).
 
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -241,4 +243,26 @@ DELETE WHERE {
 
 DELETE WHERE {
   ?c <urn:oba:postprocess#chemical-filler> ?t .
+} ;
+
+# 11. Delete exact synonyms that repeat the class's own label, together with
+#     their reified annotation axiom if they have one. They come from pattern
+#     synonym templates that render the same string as the curated
+#     defined_class_name. See
+#     https://github.com/obophenotype/bio-attribute-ontology/issues/459
+DELETE {
+  ?c oboInOwl:hasExactSynonym ?syn .
+  ?ax ?axp ?axo .
+}
+WHERE {
+  ?c rdfs:label ?label ;
+     oboInOwl:hasExactSynonym ?syn .
+  FILTER(STR(?syn) = STR(?label))
+  OPTIONAL {
+    ?ax rdf:type owl:Axiom ;
+        owl:annotatedSource ?c ;
+        owl:annotatedProperty oboInOwl:hasExactSynonym ;
+        owl:annotatedTarget ?syn .
+    ?ax ?axp ?axo .
+  }
 }
