@@ -36219,6 +36219,28 @@ Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111676>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111677>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111678>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111679>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111680>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111681>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111682>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111683>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111684>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111685>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111686>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111687>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111688>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111689>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111690>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111691>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111692>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111693>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111694>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111695>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111696>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111697>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111698>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111699>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111700>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111701>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0000000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0000002>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0000003>))
@@ -372370,6 +372392,204 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111679> "lymphotactin amount in blood")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111679> "amount of lymphotactin in blood")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111679> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000002140> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111680> (amount of regenerating islet-derived protein 3-gamma (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111680> "The amount of a regenerating islet-derived protein 3-gamma (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111680> "blood regenerating islet-derived protein 3-gamma (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111680> "level of regenerating islet-derived protein 3-gamma (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111680> "regenerating islet-derived protein 3-gamma (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111680> "amount of regenerating islet-derived protein 3-gamma (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111680> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q6UW15> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111681> (amount of uncharacterized protein C20orf202 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111681> "The amount of a uncharacterized protein C20orf202 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111681> "blood uncharacterized protein C20orf202 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111681> "level of uncharacterized protein C20orf202 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111681> "uncharacterized protein C20orf202 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111681> "amount of uncharacterized protein C20orf202 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111681> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_A1L168> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111682> (amount of uncharacterized protein C1orf226 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111682> "The amount of a uncharacterized protein C1orf226 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111682> "blood uncharacterized protein C1orf226 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111682> "level of uncharacterized protein C1orf226 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111682> "uncharacterized protein C1orf226 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111682> "amount of uncharacterized protein C1orf226 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111682> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_A1L170> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111683> (amount of short transmembrane mitochondrial protein 1 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111683> "The amount of a short transmembrane mitochondrial protein 1 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111683> "blood short transmembrane mitochondrial protein 1 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111683> "level of short transmembrane mitochondrial protein 1 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111683> "short transmembrane mitochondrial protein 1 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111683> "amount of short transmembrane mitochondrial protein 1 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111683> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_E0CX11> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111684> (amount of interferon lambda-4 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111684> "The amount of a interferon lambda-4 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111684> "blood interferon lambda-4 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111684> "interferon lambda-4 (human) amount in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111684> "level of interferon lambda-4 (human) in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111684> "amount of interferon lambda-4 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111684> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_K9M1U5> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111685> (amount of immunoglobulin kappa variable 1-5 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111685> "The amount of a immunoglobulin kappa variable 1-5 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111685> "blood immunoglobulin kappa variable 1-5 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111685> "immunoglobulin kappa variable 1-5 (human) amount in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111685> "level of immunoglobulin kappa variable 1-5 (human) in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111685> "amount of immunoglobulin kappa variable 1-5 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111685> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_P01602> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111686> (amount of transmembrane protein 225B (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111686> "The amount of a transmembrane protein 225B (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111686> "blood transmembrane protein 225B (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111686> "level of transmembrane protein 225B (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111686> "transmembrane protein 225B (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111686> "amount of transmembrane protein 225B (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111686> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_P0DP42> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111687> (amount of neutrophil defensin 3 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111687> "The amount of a neutrophil defensin 3 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111687> "blood neutrophil defensin 3 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111687> "level of neutrophil defensin 3 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111687> "neutrophil defensin 3 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111687> "amount of neutrophil defensin 3 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111687> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_P59666> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111688> (amount of uncharacterized protein KIAA0040 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111688> "The amount of a uncharacterized protein KIAA0040 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111688> "blood uncharacterized protein KIAA0040 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111688> "level of uncharacterized protein KIAA0040 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111688> "uncharacterized protein KIAA0040 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111688> "amount of uncharacterized protein KIAA0040 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111688> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q15053> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111689> (amount of TPT1-like protein (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111689> "The amount of a TPT1-like protein (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111689> "TPT1-like protein (human) amount in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111689> "blood TPT1-like protein (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111689> "level of TPT1-like protein (human) in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111689> "amount of TPT1-like protein (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111689> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q56UQ5> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111690> (amount of proline-rich protein 27 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111690> "The amount of a proline-rich protein 27 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111690> "blood proline-rich protein 27 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111690> "level of proline-rich protein 27 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111690> "proline-rich protein 27 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111690> "amount of proline-rich protein 27 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111690> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q6MZM9> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111691> (amount of BRICHOS domain-containing protein 5 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111691> "The amount of a BRICHOS domain-containing protein 5 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111691> "BRICHOS domain-containing protein 5 (human) amount in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111691> "blood BRICHOS domain-containing protein 5 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111691> "level of BRICHOS domain-containing protein 5 (human) in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111691> "amount of BRICHOS domain-containing protein 5 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111691> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q6PL45> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111692> (amount of uncharacterized protein C2orf66 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111692> "The amount of a uncharacterized protein C2orf66 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111692> "blood uncharacterized protein C2orf66 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111692> "level of uncharacterized protein C2orf66 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111692> "uncharacterized protein C2orf66 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111692> "amount of uncharacterized protein C2orf66 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111692> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q6UXQ4> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111693> (amount of spermatogenesis-associated protein 31D4 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111693> "The amount of a spermatogenesis-associated protein 31D4 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111693> "blood spermatogenesis-associated protein 31D4 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111693> "level of spermatogenesis-associated protein 31D4 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111693> "spermatogenesis-associated protein 31D4 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111693> "amount of spermatogenesis-associated protein 31D4 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111693> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q6ZUB0> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111694> (amount of uncharacterized protein C12orf76 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111694> "The amount of a uncharacterized protein C12orf76 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111694> "blood uncharacterized protein C12orf76 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111694> "level of uncharacterized protein C12orf76 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111694> "uncharacterized protein C12orf76 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111694> "amount of uncharacterized protein C12orf76 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111694> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q8N812> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111695> (amount of uncharacterized protein C19orf18 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111695> "The amount of a uncharacterized protein C19orf18 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111695> "blood uncharacterized protein C19orf18 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111695> "level of uncharacterized protein C19orf18 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111695> "uncharacterized protein C19orf18 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111695> "amount of uncharacterized protein C19orf18 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111695> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q8NEA5> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111696> (amount of uncharacterized protein C10orf105 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111696> "The amount of a uncharacterized protein C10orf105 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111696> "blood uncharacterized protein C10orf105 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111696> "level of uncharacterized protein C10orf105 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111696> "uncharacterized protein C10orf105 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111696> "amount of uncharacterized protein C10orf105 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111696> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q8TEF2> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111697> (amount of cancer/testis antigen 55 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111697> "The amount of a cancer/testis antigen 55 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111697> "blood cancer/testis antigen 55 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111697> "cancer/testis antigen 55 (human) amount in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111697> "level of cancer/testis antigen 55 (human) in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111697> "amount of cancer/testis antigen 55 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111697> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q8WUE5> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111698> (amount of serine-rich single-pass membrane protein 1 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111698> "The amount of a serine-rich single-pass membrane protein 1 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111698> "blood serine-rich single-pass membrane protein 1 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111698> "level of serine-rich single-pass membrane protein 1 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111698> "serine-rich single-pass membrane protein 1 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111698> "amount of serine-rich single-pass membrane protein 1 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111698> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q8WWF3> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111699> (amount of uncharacterized protein C22orf15 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111699> "The amount of a uncharacterized protein C22orf15 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111699> "blood uncharacterized protein C22orf15 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111699> "level of uncharacterized protein C22orf15 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111699> "uncharacterized protein C22orf15 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111699> "amount of uncharacterized protein C22orf15 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111699> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q8WYQ4> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111700> (amount of small integral membrane protein 10 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111700> "The amount of a small integral membrane protein 10 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111700> "blood small integral membrane protein 10 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111700> "level of small integral membrane protein 10 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111700> "small integral membrane protein 10 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111700> "amount of small integral membrane protein 10 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111700> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q96HG1> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111701> (amount of uncharacterized protein C20orf173 (human) in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111701> "The amount of a uncharacterized protein C20orf173 (human) when measured in blood.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111701> "blood uncharacterized protein C20orf173 (human) amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111701> "level of uncharacterized protein C20orf173 (human) in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111701> "uncharacterized protein C20orf173 (human) amount in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111701> "amount of uncharacterized protein C20orf173 (human) in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111701> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q96LM9> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
 
 # Class: <http://purl.obolibrary.org/obo/OBA_VT0000000> (mammary gland secreted fluid morphology trait)
 
