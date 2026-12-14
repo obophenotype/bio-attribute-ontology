@@ -1,0 +1,18 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+# A live OBA class whose logical definition uses an obsolete class anywhere in
+# its equivalence expression, e.g. an obsolete PRO filler of a pattern term.
+# The import slims keep obsolete classes, so the build does not fail on its own.
+# ROBOT's deprecated_class_reference reports restriction fillers only as
+# "blank node", which --base-iri drops, and never looks at intersection operands.
+# Runs in the ROBOT report on oba.owl, which has the imports merged in; the
+# merged edit file used by sparql_test does not.
+# See https://github.com/obophenotype/bio-attribute-ontology/issues/499
+SELECT DISTINCT ?entity ?property ?value WHERE {
+  VALUES ?property { owl:equivalentClass }
+  ?value owl:deprecated true .
+  ?entity owl:equivalentClass/(owl:intersectionOf/rdf:rest*/rdf:first|owl:unionOf/rdf:rest*/rdf:first|owl:someValuesFrom|owl:allValuesFrom|owl:complementOf|owl:onClass)* ?value .
+  FILTER (STRSTARTS(STR(?entity), "http://purl.obolibrary.org/obo/OBA_"))
+  FILTER NOT EXISTS { ?entity owl:deprecated true }
+}
