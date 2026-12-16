@@ -1406,6 +1406,23 @@ id: OBA:2100390 ! disease progression trait
 is_a: OBA:0000001 ! biological attribute
 
 [Term]
+id: OBA:2111710
+name: stroke volume
+def: "The volume of blood pumped out by the left ventricle of the heart with each heartbeat." []
+comment: No logical definition: "volume of blood in the left ventricle" would be the filling volume, not the volume pumped out. Placed in the hierarchy by hand. See https://github.com/obophenotype/bio-attribute-ontology/issues/440.
+synonym: "left ventricular stroke volume" EXACT []
+is_a: OBA:2045275 ! heart function attribute
+
+[Term]
+id: OBA:2111711
+name: global longitudinal strain
+def: "The percentage shortening of the left ventricular myocardium along its longitudinal axis, from base to apex, during systole." []
+comment: No logical definition: "strain of the left ventricle" would also cover radial and circumferential strain. Placed in the hierarchy by hand. See https://github.com/obophenotype/bio-attribute-ontology/issues/440.
+synonym: "left ventricular global longitudinal strain" EXACT []
+xref: NCIT:C172266
+is_a: OBA:2045275 ! heart function attribute
+
+[Term]
 id: OBA:VT0000121
 name: cardiovascular system development trait
 comment: cardiovascular system development (GO_0072358) was obsoleted
