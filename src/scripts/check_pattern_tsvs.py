@@ -5,11 +5,15 @@ Fails if
 - a defined_class ID appears in more than one row, within one TSV or across TSVs
   (dosdp emits both rows, so a repeated ID with different fillers silently gets
   two equivalence axioms; see #470);
+- a defined_class ID is also a named term or relation in the edit file (two
+  entities on one ID, which git cannot see because they sit in different
+  files; see #463). Stanzas without a `name:` are stubs for pattern terms and
+  are skipped;
 - a pattern variable declared under `vars:` has no column in the pattern's TSV
   (dosdp only warns and drops every axiom and annotation that uses the variable,
   leaving label-only classes; see #474).
 
-Usage: check_pattern_tsvs.py <dosdp-patterns dir> <pattern data dir>
+Usage: check_pattern_tsvs.py <dosdp-patterns dir> <pattern data dir> <edit file, obo format>
 """
 import csv
 import sys
@@ -19,9 +23,24 @@ from pathlib import Path
 import yaml
 
 
-def main(pattern_dir: Path, data_dir: Path) -> int:
+def named_terms(edit_file: Path):
+    """Yield (id, line number of the id) for every stanza that has a name: tag."""
+    term_id, id_line = None, 0
+    with edit_file.open(encoding="utf-8") as f:
+        for lineno, line in enumerate(f, start=1):
+            if line.startswith("id:"):
+                term_id, id_line = line.split()[1], lineno
+            elif term_id and line.startswith("name:"):
+                yield term_id, id_line
+                term_id = None
+
+
+def main(pattern_dir: Path, data_dir: Path, edit_file: Path) -> int:
     errors = []
     seen = defaultdict(list)
+
+    for term_id, lineno in named_terms(edit_file):
+        seen[term_id].append(f"{edit_file.name}:{lineno}")
 
     for tsv in sorted(data_dir.glob("*.tsv")):
         with tsv.open(newline="", encoding="utf-8") as f:
@@ -55,4 +74,4 @@ def main(pattern_dir: Path, data_dir: Path) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(Path(sys.argv[1]), Path(sys.argv[2])))
+    sys.exit(main(*map(Path, sys.argv[1:4])))
