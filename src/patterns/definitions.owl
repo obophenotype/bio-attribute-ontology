@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/oba/patterns/definitions.owl>
-<http://purl.obolibrary.org/obo/oba/releases/2026-12-11/patterns/definitions.owl>
-Annotation(owl:versionInfo "2026-12-11")
+<http://purl.obolibrary.org/obo/oba/releases/2026-12-16/patterns/definitions.owl>
+Annotation(owl:versionInfo "2026-12-16")
 
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_10033>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_10112>))
@@ -36241,6 +36241,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111698>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111699>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111700>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111701>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111838>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0000000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0000002>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0000003>))
@@ -38807,6 +38808,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000364>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000365>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000372>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000547>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000617>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000697>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000698>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000703>))
@@ -65560,11 +65562,11 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_0003475> "endocardial cushion amount")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_0003475> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/UBERON_0002062>)))
 
-# Class: <http://purl.obolibrary.org/obo/OBA_0003477> (enterocyte amount)
+# Class: <http://purl.obolibrary.org/obo/OBA_0003477> (mature enterocyte amount)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_0003477> "The amount of a enterocyte.")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_0003477> "amount of enterocyte")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_0003477> "enterocyte amount")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_0003477> "The amount of a mature enterocyte.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_0003477> "amount of mature enterocyte")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_0003477> "mature enterocyte amount")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_0003477> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000584>)))
 
 # Class: <http://purl.obolibrary.org/obo/OBA_0003478> (corpora quadrigemina color)
@@ -72644,11 +72646,11 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_0004517> "Harderian gland amount")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_0004517> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/UBERON_0004187>)))
 
-# Class: <http://purl.obolibrary.org/obo/OBA_0004518> (enterocyte functionality)
+# Class: <http://purl.obolibrary.org/obo/OBA_0004518> (mature enterocyte functionality)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_0004518> "The functionality of a enterocyte.")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_0004518> "functionality of enterocyte")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_0004518> "enterocyte functionality")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_0004518> "The functionality of a mature enterocyte.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_0004518> "functionality of mature enterocyte")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_0004518> "mature enterocyte functionality")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_0004518> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001509> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000584>)))
 
 # Class: <http://purl.obolibrary.org/obo/OBA_0004519> (PML body morphology)
@@ -78580,11 +78582,11 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_0005378> "macula densa morphology")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_0005378> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0002335>)))
 
-# Class: <http://purl.obolibrary.org/obo/OBA_0005379> (kidney granular cell morphology)
+# Class: <http://purl.obolibrary.org/obo/OBA_0005379> (juxtaglomerular granular cell morphology)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_0005379> "The morphology of a kidney granular cell.")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_0005379> "morphology of kidney granular cell")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_0005379> "kidney granular cell morphology")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_0005379> "The morphology of a juxtaglomerular granular cell.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_0005379> "morphology of juxtaglomerular granular cell")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_0005379> "juxtaglomerular granular cell morphology")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_0005379> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/CL_0000648>)))
 
 # Class: <http://purl.obolibrary.org/obo/OBA_0005380> (extraglomerular mesangial cell morphology)
@@ -372583,6 +372585,19 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111701> "amount of uncharacterized protein C20orf173 (human) in blood")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111701> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q96LM9> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
 
+# Class: <http://purl.obolibrary.org/obo/OBA_2111838> (amount of TGF-beta 1 isoform 1 latency associated peptide in blood)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111838> "The amount of a TGF-beta 1 isoform 1 latency associated peptide when measured in blood.")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/OBA_2111838> "PMID:42594746")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111838> "TGF-beta 1 isoform 1 latency associated peptide amount in blood")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111838> "amount of LAP-TGF-beta 1 in blood")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111838> "amount of LAP.TGF.beta.1 in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111838> "blood TGF-beta 1 isoform 1 latency associated peptide amount")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111838> "level of LAP-TGF-beta 1 in blood")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111838> "level of TGF-beta 1 isoform 1 latency associated peptide in blood")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111838> "amount of TGF-beta 1 isoform 1 latency associated peptide in blood")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111838> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000000617> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
+
 # Class: <http://purl.obolibrary.org/obo/OBA_VT0000000> (mammary gland secreted fluid morphology trait)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0000000> "The morphology of a mammary gland fluid/secretion.")
@@ -373817,15 +373832,15 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_VT0000477> ObjectIntersect
 
 # Class: <http://purl.obolibrary.org/obo/OBA_VT0000479> (intestinal cell morphology trait)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0000479> "The morphology of a enterocyte.")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0000479> "morphology of enterocyte")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0000479> "The morphology of a mature enterocyte.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0000479> "morphology of mature enterocyte")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_VT0000479> "intestinal cell morphology trait")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_VT0000479> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/CL_0000584>)))
 
 # Class: <http://purl.obolibrary.org/obo/OBA_VT0000481> (intestinal cell quantity)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0000481> "The has number of of a enterocyte.")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0000481> "has number of of enterocyte")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0000481> "The has number of of a mature enterocyte.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0000481> "has number of of mature enterocyte")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_VT0000481> "intestinal cell quantity")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_VT0000481> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001555> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000584>)))
 
@@ -381107,8 +381122,8 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_VT0004100> ObjectIntersect
 
 # Class: <http://purl.obolibrary.org/obo/OBA_VT0004101> (brain interneuron morphology trait)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0004101> "The morphology of a interneuron when measured in brain.")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0004101> "brain interneuron morphology")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0004101> "The morphology of a interneuron (sensu lato) when measured in brain.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0004101> "brain interneuron (sensu lato) morphology")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_VT0004101> "brain interneuron morphology trait")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_VT0004101> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/CL_0000099> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000955>)))))
 
@@ -383772,15 +383787,15 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_VT0006000> ObjectIntersect
 
 # Class: <http://purl.obolibrary.org/obo/OBA_VT0006004> (interneuron morphology trait)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0006004> "The morphology of a interneuron.")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0006004> "morphology of interneuron")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0006004> "The morphology of a interneuron (sensu lato).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "obo:oba/patterns/entity_attribute_part_of") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0006004> "morphology of interneuron (sensu lato)")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_VT0006004> "interneuron morphology trait")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_VT0006004> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/CL_0000099>)))
 
 # Class: <http://purl.obolibrary.org/obo/OBA_VT0006005> (interneuron quantity)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0006005> "The has number of of a interneuron.")
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0006005> "has number of of interneuron")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0006005> "The has number of of a interneuron (sensu lato).")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0006005> "has number of of interneuron (sensu lato)")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_VT0006005> "interneuron quantity")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_VT0006005> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001555> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000099>)))
 
