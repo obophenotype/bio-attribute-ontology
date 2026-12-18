@@ -36241,6 +36241,14 @@ Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111698>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111699>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111700>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111701>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111702>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111703>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111704>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111705>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111706>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111707>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111708>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111709>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111816>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111817>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111818>))
@@ -70178,6 +70186,7 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_0004158> ObjectIntersectio
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_0004159> "The frequency of a respiratory gaseous exchange by respiratory system.")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_0004159> "frequency of respiratory gaseous exchange by respiratory system")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_0004159> "respiratory rate")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_0004159> "respiratory gaseous exchange by respiratory system frequency")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_0004159> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000044> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/GO_0007585>)))
 
@@ -142417,6 +142426,7 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2045234> ObjectIntersectio
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2045235> "The buoyancy of a erythrocyte.")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/OBA_2045235> "https://orcid.org/0000-0001-8314-2140")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2045235> "buoyancy of erythrocyte")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2045235> "erythrocyte sedimentation rate")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2045235> "blood sedimentation trait")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2045235> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001420> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000232>)))
 
@@ -143730,6 +143740,8 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2045389> ObjectIntersectio
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2045390> "The ratio of a basophil.")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/OBA_2045390> "https://orcid.org/0000-0001-8314-2140")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2045390> "basophil percentage")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2045390> "basophil percentage of leukocytes")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2045390> "ratio of basophil")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2045390> "basophil ratio")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2045390> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000767>)))
@@ -143738,6 +143750,8 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2045390> ObjectIntersectio
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2045391> "The ratio of a eosinophil.")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/OBA_2045391> "https://orcid.org/0000-0001-8314-2140")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2045391> "eosinophil percentage")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2045391> "eosinophil percentage of leukocytes")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2045391> "ratio of eosinophil")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2045391> "eosinophil ratio")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2045391> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000771>)))
@@ -372605,6 +372619,77 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111701> "amount of uncharacterized protein C20orf173 (human) in blood")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111701> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q96LM9> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>)))))
 
+# Class: <http://purl.obolibrary.org/obo/OBA_2111702> (lymphocyte ratio)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111702> "The ratio of a lymphocyte.")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111702> "lymphocyte percentage")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111702> "lymphocyte percentage of leukocytes")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111702> "ratio of lymphocyte")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111702> "lymphocyte ratio")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111702> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000542>)))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111703> (monocyte ratio)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111703> "The ratio of a monocyte.")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111703> "monocyte percentage")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111703> "monocyte percentage of leukocytes")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111703> "ratio of monocyte")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111703> "monocyte ratio")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111703> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000576>)))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111704> (neutrophil ratio)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111704> "The ratio of a neutrophil.")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111704> "neutrophil percentage")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111704> "neutrophil percentage of leukocytes")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111704> "ratio of neutrophil")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111704> "neutrophil ratio")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111704> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000775>)))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111705> (mean corpuscular hemoglobin concentration)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111705> "The concentration of of a hemoglobin when measured in erythrocyte.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111705> "erythrocyte hemoglobin concentration of")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111705> "mean corpuscular hemoglobin concentration")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111705> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000033> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/CHEBI_35143> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/CL_0000232>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111706> (amount of high-density lipoprotein cholesterol in blood during fasting)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111706> "The amount of a high-density lipoprotein cholesterol when measured in blood during fasting.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "oba:patterns/attribute_location_during_activity") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111706> "blood amount high-density lipoprotein cholesterol during fasting")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111706> "fasting HDL cholesterol")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "oba:patterns/attribute_location_during_activity") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111706> "high-density lipoprotein cholesterol amount in blood during fasting")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "oba:patterns/attribute_location_during_activity") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111706> "level of high-density lipoprotein cholesterol in blood during fasting")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111706> "amount of high-density lipoprotein cholesterol in blood during fasting")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111706> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/CHEBI_47775> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0017502> <http://purl.obolibrary.org/obo/OBI_0003653>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111707> (amount of low-density lipoprotein cholesterol in blood during fasting)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111707> "The amount of a low-density lipoprotein cholesterol when measured in blood during fasting.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "oba:patterns/attribute_location_during_activity") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111707> "blood amount low-density lipoprotein cholesterol during fasting")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111707> "fasting LDL cholesterol")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "oba:patterns/attribute_location_during_activity") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111707> "level of low-density lipoprotein cholesterol in blood during fasting")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "oba:patterns/attribute_location_during_activity") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111707> "low-density lipoprotein cholesterol amount in blood during fasting")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111707> "amount of low-density lipoprotein cholesterol in blood during fasting")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111707> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/CHEBI_47774> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0017502> <http://purl.obolibrary.org/obo/OBI_0003653>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111708> (amount of very-low-density lipoprotein cholesterol in blood during fasting)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111708> "The amount of a very-low-density lipoprotein cholesterol when measured in blood during fasting.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "oba:patterns/attribute_location_during_activity") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111708> "blood amount very-low-density lipoprotein cholesterol during fasting")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111708> "fasting VLDL cholesterol")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "oba:patterns/attribute_location_during_activity") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111708> "level of very-low-density lipoprotein cholesterol in blood during fasting")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "oba:patterns/attribute_location_during_activity") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111708> "very-low-density lipoprotein cholesterol amount in blood during fasting")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111708> "amount of very-low-density lipoprotein cholesterol in blood during fasting")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111708> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/CHEBI_47773> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000178>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0017502> <http://purl.obolibrary.org/obo/OBI_0003653>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111709> (left atrial volume index)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/attribute_ratio") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111709> "A compound attribute that is the ratio of left atrium capacity to body surface area.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/attribute_ratio") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111709> "the ratio of left atrium capacity to body surface area")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111709> "left atrial volume index")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111709> ObjectIntersectionOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0020202> <http://purl.obolibrary.org/obo/OBA_VT0004063>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0020203> <http://purl.obolibrary.org/obo/OBA_2045439>)) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002314> <http://purl.obolibrary.org/obo/UBERON_0001062>)))
+
 # Class: <http://purl.obolibrary.org/obo/OBA_2111816> (amount of aldehyde dehydrogenase, mitochondrial in zone of skin)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111816> "The amount of a aldehyde dehydrogenase, mitochondrial when measured in zone of skin.")
@@ -376738,6 +376823,7 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_VT0001565> ObjectIntersect
 # Class: <http://purl.obolibrary.org/obo/OBA_VT0001569> (blood bilirubin amount)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_VT0001569> "The amount of a bilirubin IXalpha when measured in blood.")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym> <http://purl.obolibrary.org/obo/OBA_VT0001569> "total bilirubin")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0001569> "bilirubin IXalpha amount in blood")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0001569> "blood bilirubin IXalpha amount")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_VT0001569> "blood bilirubin level")
@@ -392742,9 +392828,12 @@ SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001462> Ob
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001463> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0005886>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001463> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/GO_0005886>))))
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001464> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0016020>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001464> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/GO_0016020>))))
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001464> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0001844>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001464> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/UBERON_0001844>))))
+SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/CL_0000542>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000542>))))
+SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/CL_0000576>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000576>))))
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/CL_0000738>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000738>))))
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/CL_0000767>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000767>))))
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/CL_0000771>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000771>))))
+SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/CL_0000775>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000775>))))
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0002190>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001470> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/UBERON_0002190>))))
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001488> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/CL_0000019>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001488> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000019>))))
 SubClassOf(ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001488> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/CL_0000775>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0001488> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/CL_0000775>))))
