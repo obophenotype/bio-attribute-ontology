@@ -528107,19 +528107,19 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/UBERON_8930191> ObjectIntersec
 SubClassOf(<http://purl.obolibrary.org/obo/UBERON_8930191> <http://purl.obolibrary.org/obo/UBERON_0003567>)
 SubClassOf(<http://purl.obolibrary.org/obo/UBERON_8930191> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0002106>))
 
-# Class: <https://bioregistry.io/lipidmaps:LMPK12010207> (cyanidin 35-diglucoside (66-malyl diester))
+# Class: <https://bioregistry.io/lipidmaps:LMPK12010207> (Cyanidin 3,5-diglucoside (6'',6'''-malyl diester))
 
-AnnotationAssertion(rdfs:label <https://bioregistry.io/lipidmaps:LMPK12010207> "cyanidin 35-diglucoside (66-malyl diester)")
+AnnotationAssertion(rdfs:label <https://bioregistry.io/lipidmaps:LMPK12010207> "Cyanidin 3,5-diglucoside (6'',6'''-malyl diester)")
 SubClassOf(<https://bioregistry.io/lipidmaps:LMPK12010207> <http://purl.obolibrary.org/obo/CHEBI_18059>)
 
-# Class: <https://bioregistry.io/lipidmaps:LMSP00000010> (n-(15z-tetracosenoyl)-1-deoxysphing-4-enine)
+# Class: <https://bioregistry.io/lipidmaps:LMSP00000010> (N-(15Z-tetracosenoyl)-1-deoxysphing-4-enine)
 
-AnnotationAssertion(rdfs:label <https://bioregistry.io/lipidmaps:LMSP00000010> "n-(15z-tetracosenoyl)-1-deoxysphing-4-enine")
+AnnotationAssertion(rdfs:label <https://bioregistry.io/lipidmaps:LMSP00000010> "N-(15Z-tetracosenoyl)-1-deoxysphing-4-enine")
 SubClassOf(<https://bioregistry.io/lipidmaps:LMSP00000010> <http://purl.obolibrary.org/obo/CHEBI_18059>)
 
-# Class: <https://bioregistry.io/lipidmaps:LMST03020077> ((5z7e)-(3s)-262626272727-hexafluoro-910-seco-5710(19)16-cholestatetraen-23-yne-325-diol)
+# Class: <https://bioregistry.io/lipidmaps:LMST03020077> ((5Z,7E)-(3S)-26,26,26,27,27,27-hexafluoro-9,10-seco-5,7,10(19),16-cholestatetraen-23-yne-3,25-diol)
 
-AnnotationAssertion(rdfs:label <https://bioregistry.io/lipidmaps:LMST03020077> "(5z7e)-(3s)-262626272727-hexafluoro-910-seco-5710(19)16-cholestatetraen-23-yne-325-diol")
+AnnotationAssertion(rdfs:label <https://bioregistry.io/lipidmaps:LMST03020077> "(5Z,7E)-(3S)-26,26,26,27,27,27-hexafluoro-9,10-seco-5,7,10(19),16-cholestatetraen-23-yne-3,25-diol")
 SubClassOf(<https://bioregistry.io/lipidmaps:LMST03020077> <http://purl.obolibrary.org/obo/CHEBI_18059>)
 
 # Class: <https://swisslipids.org/rdf/SLM_000001188> (Glycerophosphocholines)
