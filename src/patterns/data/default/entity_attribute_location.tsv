@@ -16,7 +16,7 @@ OBA:VT0001105	peripheral nervous system glial cell morphology trait	CL:0000125	g
 OBA:VT0001560	blood insulin amount	PR:000009054	insulin	PATO:0000070	amount	UBERON:0000178	blood						
 OBA:VT0001562	blood calcium amount	CHEBI:22984	calcium atom	PATO:0000070	amount	UBERON:0000178	blood						
 OBA:VT0001565	blood phosphate amount	CHEBI:26020	phosphate	PATO:0000070	amount	UBERON:0000178	blood						
-OBA:VT0001569	blood bilirubin amount	CHEBI:16990	bilirubin	PATO:0000070	amount	UBERON:0000178	blood						
+OBA:VT0001569	blood bilirubin amount	CHEBI:16990	bilirubin	PATO:0000070	amount	UBERON:0000178	blood		total bilirubin				
 OBA:VT0001754	blood corticotropin-releasing hormone amount	PR:000005867	corticoliberin	PATO:0000070	amount	UBERON:0000178	blood						
 OBA:VT0001758	urine glucose amount	CHEBI:17234	glucose	PATO:0000070	amount	UBERON:0001088	urine						
 OBA:VT0001771	blood magnesium amount	CHEBI:25107	magnesium atom	PATO:0000070	amount	UBERON:0000178	blood						
@@ -26066,6 +26066,7 @@ OBA:2111698		PR:Q8WWF3	serine-rich single-pass membrane protein 1 (human)	PATO:0
 OBA:2111699		PR:Q8WYQ4	uncharacterized protein C22orf15 (human)	PATO:0000070	amount	UBERON:0000178	blood							
 OBA:2111700		PR:Q96HG1	small integral membrane protein 10 (human)	PATO:0000070	amount	UBERON:0000178	blood							
 OBA:2111701		PR:Q96LM9	uncharacterized protein C20orf173 (human)	PATO:0000070	amount	UBERON:0000178	blood							
+OBA:2111705	mean corpuscular hemoglobin concentration	CHEBI:35143	hemoglobin	PATO:0000033	concentration of	CL:0000232	erythrocyte							
 OBA:2111712	amount of 1-(5Z,8Z,11Z,14Z,17Z-eicosapentaenoyl)-sn-glycero-3-phospho-1D-myo-inositol	SLM:000043005	1-(5Z,8Z,11Z,14Z,17Z-eicosapentaenoyl)-sn-glycero-3-phospho-1D-myo-inositol	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2111713	amount of 1-O-(1Z-eicosenyl)-sn-glycero-3-phospho-1D-myo-inositol	SLM:000055190	1-O-(1Z-eicosenyl)-sn-glycero-3-phospho-1D-myo-inositol	PATO:0000070	amount	UBERON:0001062	anatomical entity							
 OBA:2111714	amount of Phosphatidylcholine (14:0_18:2)	SLM:000063565	Phosphatidylcholine (14:0_18:2)	PATO:0000070	amount	UBERON:0001062	anatomical entity							
