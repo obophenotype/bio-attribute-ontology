@@ -36403,6 +36403,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111876>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111877>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111878>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111879>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBA_2111880>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0000000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0000002>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0000003>))
@@ -374278,6 +374279,14 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111879> "zone of skin transmembrane protein 173 amount")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111879> "amount of transmembrane protein 173 in zone of skin")
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111879> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000016417> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/UBERON_0000014>)))))
+
+# Class: <http://purl.obolibrary.org/obo/OBA_2111880> (reticulocyte mean corpuscular hemoglobin concentration)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBA_2111880> "The concentration of of a hemoglobin when measured in reticulocyte.")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111880> "reticulocyte corpuscular hemoglobin concentration mean")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "AUTO:patterns/patterns/entity_attribute_location") <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/OBA_2111880> "reticulocyte hemoglobin concentration of")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBA_2111880> "reticulocyte mean corpuscular hemoglobin concentration")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBA_2111880> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PATO_0000033> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/CHEBI_35143> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/CL_0000558>)))))
 
 # Class: <http://purl.obolibrary.org/obo/OBA_VT0000000> (mammary gland secreted fluid morphology trait)
 
