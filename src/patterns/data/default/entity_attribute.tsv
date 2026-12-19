@@ -2912,7 +2912,7 @@ OBA:0004153		UBERON:0000941	cranial nerve II	PATO:0002005	concavity
 OBA:0004156		GO:0097421	liver regeneration	PATO:0000161	rate			
 OBA:0004157		UBERON:0001782	pigmented layer of retina	PATO:0000117	size			
 OBA:0004158		GO:0097205	renal filtration	PATO:0000161	rate			
-OBA:0004159		GO:0007585	respiratory gaseous exchange	PATO:0000044	frequency			
+OBA:0004159		GO:0007585	respiratory gaseous exchange	PATO:0000044	frequency	respiratory rate		
 OBA:0004161		UBERON:0004237	blood vessel smooth muscle	PATO:0001509	functionality			
 OBA:0004162		UBERON:0001630	muscle organ	PATO:0001579	contractility			
 OBA:0004164		UBERON:0002080	heart right ventricle	PATO:0002037	degeneration			
@@ -4107,7 +4107,7 @@ OBA:2045231	height growth attribute	GO:0040007	growth	PATO:0000119	height			http
 OBA:2045232	pulmonary artery root diameter	UBERON:0002333	pulmonary trunk	PATO:0001334	diameter			https://orcid.org/0000-0001-8314-2140
 OBA:2045233	pulmonary artery diameter	UBERON:0002012	pulmonary artery	PATO:0001334	diameter			https://orcid.org/0000-0001-8314-2140
 OBA:2045234	hearing threshold trait	GO:0007605	sensory perception of sound	PATO:0000152	threshold			https://orcid.org/0000-0001-8314-2140
-OBA:2045235	blood sedimentation trait	CL:0000232	erythrocyte	PATO:0001420	buoyancy			https://orcid.org/0000-0001-8314-2140
+OBA:2045235	blood sedimentation trait	CL:0000232	erythrocyte	PATO:0001420	buoyancy	erythrocyte sedimentation rate		https://orcid.org/0000-0001-8314-2140
 OBA:2045236	granule cell layer dentate gyrus volume	UBERON:0005381	dentate gyrus granule cell layer	PATO:0000918	volume			https://orcid.org/0000-0001-8314-2140
 OBA:2045237	dentate gyrus volume	UBERON:0001885	dentate gyrus of hippocampal formation	PATO:0000918	volume			https://orcid.org/0000-0001-8314-2140
 OBA:2045238	caudal anterior cingulate cortex volume	UBERON:0028715	caudal anterior cingulate cortex	PATO:0000918	volume			https://orcid.org/0000-0001-8314-2140
@@ -4169,8 +4169,8 @@ OBA:2045296	defense response to other organism process attribute	GO:0098542	defe
 OBA:2045328	DNA methylation process attribute	GO:0009008	DNA-methyltransferase activity	PATO:0001236	process quality			https://orcid.org/0000-0001-8314-2140|https://orcid.org/0000-0001-6757-4744
 OBA:2045372	gestational blood glucose amount	UBERON:0009097	gravid organism	OBA:VT0000188	blood glucose amount			https://orcid.org/0000-0001-8314-2140	gestational blood glucose level
 OBA:2045389	leukocyte ratio	CL:0000738	leukocyte	PATO:0001470	ratio			https://orcid.org/0000-0001-8314-2140
-OBA:2045390	basophil ratio	CL:0000767	basophil	PATO:0001470	ratio			https://orcid.org/0000-0001-8314-2140
-OBA:2045391	eosinophil ratio	CL:0000771	eosinophil	PATO:0001470	ratio			https://orcid.org/0000-0001-8314-2140
+OBA:2045390	basophil ratio	CL:0000767	basophil	PATO:0001470	ratio	basophil percentage|basophil percentage of leukocytes		https://orcid.org/0000-0001-8314-2140
+OBA:2045391	eosinophil ratio	CL:0000771	eosinophil	PATO:0001470	ratio	eosinophil percentage|eosinophil percentage of leukocytes		https://orcid.org/0000-0001-8314-2140
 OBA:2045406		CL:0002535	epithelial cell of cervix	PATO:0000051	morphology			https://orcid.org/0000-0001-8314-2140
 OBA:2045407	response to bacterium process attribute	GO:0009617	response to bacterium	PATO:0001236	process quality			https://orcid.org/0000-0001-8314-2140
 OBA:2045408	amniotic fluid pH	UBERON:0000173	amniotic fluid	PATO:0001842	acidity			https://orcid.org/0000-0001-8314-2140
@@ -4232,3 +4232,6 @@ OBA:2100044	ganglion cell-inner plexiform layer thickness	UBERON:1200341	ganglio
 OBA:2100045	collagen band thickness	UBERON:1200340	collagen band	PATO:0000915	thickness			https://orcid.org/0000-0001-6677-8489
 OBA:2045467	nucleus position	GO:0005634	nucleus	PATO:0000140	position			https://orcid.org/0000-0001-8314-2140	
 OBA:2045468	spindle pole body position	GO:0005816	spindle pole body	PATO:0000140	position			https://orcid.org/0000-0001-8314-2140	
+OBA:2111702	lymphocyte ratio	CL:0000542	lymphocyte	PATO:0001470	ratio	lymphocyte percentage|lymphocyte percentage of leukocytes			
+OBA:2111703	monocyte ratio	CL:0000576	monocyte	PATO:0001470	ratio	monocyte percentage|monocyte percentage of leukocytes			
+OBA:2111704	neutrophil ratio	CL:0000775	neutrophil	PATO:0001470	ratio	neutrophil percentage|neutrophil percentage of leukocytes			
