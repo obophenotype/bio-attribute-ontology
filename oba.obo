@@ -1,5 +1,5 @@
 format-version: 1.2
-data-version: releases/2026-12-19
+data-version: releases/2026-12-21
 synonymtypedef: OMO:0003000 "abbreviation"
 default-namespace: oba
 idspace: dc http://purl.org/dc/elements/1.1/ 
@@ -12,7 +12,7 @@ ontology: oba
 property_value: dc:description "A collection of biological attributes (traits) covering all kingdoms of life. Interoperable with VT (vertebrate trait ontology) and TO (plant trait ontology). Extends PATO." xsd:string
 property_value: dc:title "Ontology of Biological Attributes (OBA)" xsd:string
 property_value: IAO:0000700 OBA:0000001
-property_value: owl:versionInfo "2026-12-19" xsd:string
+property_value: owl:versionInfo "2026-12-21" xsd:string
 property_value: terms:license http://creativecommons.org/publicdomain/zero/1.0/
 
 [Term]
@@ -578644,6 +578644,377 @@ is_a: OBA:1000459 ! skin of body characteristic
 is_a: OBA:2107087 ! amount of stromal interaction molecule 1
 
 [Term]
+id: OBA:2111852
+name: amount of coatomer subunit gamma-2
+def: "The amount of a coatomer subunit gamma-2." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "coatomer subunit gamma-2 amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Coatomer subunit gamma-2 measurement" EXACT []
+synonym: "level of coatomer subunit gamma-2" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111853
+name: amount of CXXC motif containing zinc binding protein
+def: "The amount of a CXXC motif containing zinc binding protein." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "CXXC motif containing zinc binding protein amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "CXXC motif containing zinc binding protein measurement" EXACT []
+synonym: "level of CXXC motif containing zinc binding protein" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111854
+name: amount of dehydrogenase/reductase SDR family member 1
+def: "The amount of a dehydrogenase/reductase SDR family member 1." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "dehydrogenase/reductase SDR family member 1 amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Dehydrogenase/reductase SDR family member 1 measurement" EXACT []
+synonym: "level of dehydrogenase/reductase SDR family member 1" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111855
+name: amount of D-glutamate cyclase, mitochondrial
+def: "The amount of a D-glutamate cyclase, mitochondrial." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "D-glutamate cyclase, mitochondrial amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "D-glutamate cyclase, mitochondrial measurement" EXACT []
+synonym: "level of D-glutamate cyclase, mitochondrial" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111856
+name: amount of immunoglobulin heavy constant gamma 3
+def: "The amount of a immunoglobulin heavy constant gamma 3." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "immunoglobulin heavy constant gamma 3 amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Immunoglobulin heavy constant gamma 3 measurement" EXACT []
+synonym: "level of immunoglobulin heavy constant gamma 3" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111857
+name: amount of involucrin
+def: "The amount of a involucrin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "involucrin amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Involucrin measurement" EXACT []
+synonym: "level of involucrin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111858
+name: amount of iron-sulfur cluster assembly factor IBA57, mitochondrial
+def: "The amount of a iron-sulfur cluster assembly factor IBA57, mitochondrial." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "iron-sulfur cluster assembly factor IBA57, mitochondrial amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Iron-sulfur cluster assembly factor IBA57, mitochondrial measurement" EXACT []
+synonym: "level of iron-sulfur cluster assembly factor IBA57, mitochondrial" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111859
+name: amount of ketosamine-3-kinase
+def: "The amount of a ketosamine-3-kinase." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "ketosamine-3-kinase amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Ketosamine-3-kinase measurement" EXACT []
+synonym: "level of ketosamine-3-kinase" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111860
+name: amount of myoferlin
+def: "The amount of a myoferlin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of myoferlin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "myoferlin amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Myoferlin measurement" EXACT []
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111861
+name: amount of NADPH:adrenodoxin oxidoreductase, mitochondrial
+def: "The amount of a NADPH:adrenodoxin oxidoreductase, mitochondrial." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of NADPH:adrenodoxin oxidoreductase, mitochondrial" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "NADPH:adrenodoxin oxidoreductase, mitochondrial amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "NADPH:adrenodoxin oxidoreductase, mitochondrial measurement" EXACT []
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111862
+name: amount of phospholipid hydroperoxide glutathione peroxidase GPX4
+def: "The amount of a phospholipid hydroperoxide glutathione peroxidase GPX4." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of phospholipid hydroperoxide glutathione peroxidase GPX4" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "phospholipid hydroperoxide glutathione peroxidase GPX4 amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Phospholipid hydroperoxide glutathione peroxidase GPX4 measurement" EXACT []
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111863
+name: amount of plasminogen receptor (KT)
+def: "The amount of a plasminogen receptor (KT)." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of plasminogen receptor (KT)" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "plasminogen receptor (KT) amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Plasminogen receptor (KT) measurement" EXACT []
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111864
+name: amount of protein NipSnap homolog 3A
+def: "The amount of a protein NipSnap homolog 3A." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of protein NipSnap homolog 3A" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "protein NipSnap homolog 3A amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Protein NipSnap homolog 3A measurement" EXACT []
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111865
+name: amount of transmembrane protein 173
+def: "The amount of a transmembrane protein 173." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of transmembrane protein 173" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "stimulator of interferon genes protein measurement" EXACT []
+synonym: "transmembrane protein 173 amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "transmembrane protein 173 measurement" EXACT []
+xref: PMID:42744774
+is_a: OBA:VT0010120 ! protein amount
+
+[Term]
+id: OBA:2111866
+name: amount of coatomer subunit gamma-2 in zone of skin
+def: "The amount of a coatomer subunit gamma-2 when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of Coatomer subunit gamma-2 in skin" EXACT []
+synonym: "coatomer subunit gamma-2 amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of coatomer subunit gamma-2 in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin COPG2" EXACT []
+synonym: "Skin COPG2 level" EXACT []
+synonym: "zone of skin coatomer subunit gamma-2 amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111852 ! amount of coatomer subunit gamma-2
+
+[Term]
+id: OBA:2111867
+name: amount of CXXC motif containing zinc binding protein in zone of skin
+def: "The amount of a CXXC motif containing zinc binding protein when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of CXXC motif containing zinc binding protein in skin" EXACT []
+synonym: "CXXC motif containing zinc binding protein amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of CXXC motif containing zinc binding protein in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin CZIB" EXACT []
+synonym: "Skin CZIB level" EXACT []
+synonym: "zone of skin CXXC motif containing zinc binding protein amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111853 ! amount of CXXC motif containing zinc binding protein
+
+[Term]
+id: OBA:2111868
+name: amount of dehydrogenase/reductase SDR family member 1 in zone of skin
+def: "The amount of a dehydrogenase/reductase SDR family member 1 when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of Dehydrogenase/reductase SDR family member 1 in skin" EXACT []
+synonym: "dehydrogenase/reductase SDR family member 1 amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of dehydrogenase/reductase SDR family member 1 in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin DHRS1" EXACT []
+synonym: "Skin DHRS1 level" EXACT []
+synonym: "zone of skin dehydrogenase/reductase SDR family member 1 amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111854 ! amount of dehydrogenase/reductase SDR family member 1
+
+[Term]
+id: OBA:2111869
+name: amount of D-glutamate cyclase, mitochondrial in zone of skin
+def: "The amount of a D-glutamate cyclase, mitochondrial when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of D-glutamate cyclase, mitochondrial in skin" EXACT []
+synonym: "D-glutamate cyclase, mitochondrial amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of D-glutamate cyclase, mitochondrial in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin DGLUCY" EXACT []
+synonym: "Skin DGLUCY level" EXACT []
+synonym: "zone of skin D-glutamate cyclase, mitochondrial amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111855 ! amount of D-glutamate cyclase, mitochondrial
+
+[Term]
+id: OBA:2111870
+name: amount of immunoglobulin heavy constant gamma 3 in zone of skin
+def: "The amount of a immunoglobulin heavy constant gamma 3 when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of Immunoglobulin heavy constant gamma 3 in skin" EXACT []
+synonym: "immunoglobulin heavy constant gamma 3 amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of immunoglobulin heavy constant gamma 3 in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin IGHG3" EXACT []
+synonym: "Skin IGHG3 level" EXACT []
+synonym: "zone of skin immunoglobulin heavy constant gamma 3 amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111856 ! amount of immunoglobulin heavy constant gamma 3
+
+[Term]
+id: OBA:2111871
+name: amount of involucrin in zone of skin
+def: "The amount of a involucrin when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of Involucrin in skin" EXACT []
+synonym: "involucrin amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of involucrin in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin IVL" EXACT []
+synonym: "Skin IVL level" EXACT []
+synonym: "zone of skin involucrin amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111857 ! amount of involucrin
+
+[Term]
+id: OBA:2111872
+name: amount of iron-sulfur cluster assembly factor IBA57, mitochondrial in zone of skin
+def: "The amount of a iron-sulfur cluster assembly factor IBA57, mitochondrial when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of Iron-sulfur cluster assembly factor IBA57, mitochondrial in skin" EXACT []
+synonym: "iron-sulfur cluster assembly factor IBA57, mitochondrial amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of iron-sulfur cluster assembly factor IBA57, mitochondrial in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin IBA57" EXACT []
+synonym: "Skin IBA57 level" EXACT []
+synonym: "zone of skin iron-sulfur cluster assembly factor IBA57, mitochondrial amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111858 ! amount of iron-sulfur cluster assembly factor IBA57, mitochondrial
+
+[Term]
+id: OBA:2111873
+name: amount of ketosamine-3-kinase in zone of skin
+def: "The amount of a ketosamine-3-kinase when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of Ketosamine-3-kinase in skin" EXACT []
+synonym: "ketosamine-3-kinase amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of ketosamine-3-kinase in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin FN3KRP" EXACT []
+synonym: "Skin FN3KRP level" EXACT []
+synonym: "zone of skin ketosamine-3-kinase amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111859 ! amount of ketosamine-3-kinase
+
+[Term]
+id: OBA:2111874
+name: amount of myoferlin in zone of skin
+def: "The amount of a myoferlin when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of Myoferlin in skin" EXACT []
+synonym: "level of myoferlin in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "myoferlin amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin MYOF" EXACT []
+synonym: "Skin MYOF level" EXACT []
+synonym: "zone of skin myoferlin amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111860 ! amount of myoferlin
+
+[Term]
+id: OBA:2111875
+name: amount of NADPH:adrenodoxin oxidoreductase, mitochondrial in zone of skin
+def: "The amount of a NADPH:adrenodoxin oxidoreductase, mitochondrial when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of NADPH:adrenodoxin oxidoreductase, mitochondrial in skin" EXACT []
+synonym: "level of NADPH:adrenodoxin oxidoreductase, mitochondrial in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "NADPH:adrenodoxin oxidoreductase, mitochondrial amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin FDXR" EXACT []
+synonym: "Skin FDXR level" EXACT []
+synonym: "zone of skin NADPH:adrenodoxin oxidoreductase, mitochondrial amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111861 ! amount of NADPH:adrenodoxin oxidoreductase, mitochondrial
+
+[Term]
+id: OBA:2111876
+name: amount of phospholipid hydroperoxide glutathione peroxidase GPX4 in zone of skin
+def: "The amount of a phospholipid hydroperoxide glutathione peroxidase GPX4 when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of Phospholipid hydroperoxide glutathione peroxidase GPX4 in skin" EXACT []
+synonym: "level of phospholipid hydroperoxide glutathione peroxidase GPX4 in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "phospholipid hydroperoxide glutathione peroxidase GPX4 amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin GPX4" EXACT []
+synonym: "Skin GPX4 level" EXACT []
+synonym: "zone of skin phospholipid hydroperoxide glutathione peroxidase GPX4 amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111862 ! amount of phospholipid hydroperoxide glutathione peroxidase GPX4
+
+[Term]
+id: OBA:2111877
+name: amount of plasminogen receptor (KT) in zone of skin
+def: "The amount of a plasminogen receptor (KT) when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of Plasminogen receptor (KT) in skin" EXACT []
+synonym: "level of plasminogen receptor (KT) in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "plasminogen receptor (KT) amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin PLGRKT" EXACT []
+synonym: "Skin PLGRKT level" EXACT []
+synonym: "zone of skin plasminogen receptor (KT) amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111863 ! amount of plasminogen receptor (KT)
+
+[Term]
+id: OBA:2111878
+name: amount of protein NipSnap homolog 3A in zone of skin
+def: "The amount of a protein NipSnap homolog 3A when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of Protein NipSnap homolog 3A in skin" EXACT []
+synonym: "level of protein NipSnap homolog 3A in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "protein NipSnap homolog 3A amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin NIPSNAP3A" EXACT []
+synonym: "Skin NIPSNAP3A level" EXACT []
+synonym: "zone of skin protein NipSnap homolog 3A amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111864 ! amount of protein NipSnap homolog 3A
+
+[Term]
+id: OBA:2111879
+name: amount of transmembrane protein 173 in zone of skin
+def: "The amount of a transmembrane protein 173 when measured in zone of skin." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of stimulator of interferon genes protein in skin" EXACT []
+synonym: "amount of transmembrane protein 173 in skin" EXACT []
+synonym: "level of transmembrane protein 173 in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "Skin STING1" EXACT []
+synonym: "Skin STING1 level" EXACT []
+synonym: "transmembrane protein 173 amount in zone of skin" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "zone of skin transmembrane protein 173 amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42744774
+is_a: OBA:1000459 ! skin of body characteristic
+is_a: OBA:2111865 ! amount of transmembrane protein 173
+
+[Term]
+id: OBA:2111880
+name: reticulocyte mean corpuscular hemoglobin concentration
+def: "The concentration of of a hemoglobin when measured in reticulocyte." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "reticulocyte corpuscular hemoglobin concentration mean" EXACT []
+synonym: "reticulocyte hemoglobin concentration of" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+is_a: OBA:2045305 ! reticulocyte corpuscular hemoglobin content attribute
+is_a: PATO:0000033 ! concentration of
+
+[Term]
+id: OBA:2111881
+name: amount of TGF-beta 1 isoform 1 latency associated peptide in blood
+def: "The amount of a TGF-beta 1 isoform 1 latency associated peptide when measured in blood." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "amount of LAP-TGF-beta 1 in blood" EXACT []
+synonym: "blood TGF-beta 1 isoform 1 latency associated peptide amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of LAP-TGF-beta 1 in blood" EXACT []
+synonym: "level of TGF-beta 1 isoform 1 latency associated peptide in blood" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "TGF-beta 1 isoform 1 latency associated peptide amount in blood" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:42594746
+is_a: OBA:2051121 ! amount of TGF-beta 1 in blood
+is_a: OBA:2107786 ! amount of glycoprotein in blood
+
+[Term]
+id: OBA:2111882
+name: amount of pregnancy-specific beta-1-glycoprotein 9 in blood
+def: "The amount of a pregnancy-specific beta-1-glycoprotein 9 when measured in blood." [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "blood pregnancy-specific beta-1-glycoprotein 9 amount" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+synonym: "level of pregnancy-specific beta-1-glycoprotein 9 in blood" EXACT OMO:0003000 []
+synonym: "pregnancy-specific beta-1-glycoprotein 9 amount in blood" EXACT [AUTO:patterns/patterns/entity_attribute_location]
+xref: PMID:37794183
+is_a: OBA:VT0005416 ! blood protein amount
+property_value: terms:contributor "https://orcid.org/0000-0001-6757-4744" xsd:string
+
+[Term]
 id: OBA:VT0000000
 name: mammary gland secreted fluid morphology trait
 def: "The morphology of a mammary gland fluid/secretion." [obo:oba/patterns/entity_attribute_part_of]
@@ -608152,11 +608523,25 @@ comment: Category=gene.
 is_a: PR:000000038 ! BMP receptor-regulated SMAD family member protein
 
 [Term]
+id: PR:000000397
+name: TGF-beta 1 isoform 1
+comment: Category=sequence.
+is_a: PR:000000182 ! TGF-beta 1
+
+[Term]
 id: PR:000000547
 name: tumor necrosis factor ligand superfamily member 6 isoform FasL soluble form
 comment: Category=modification.
 is_a: PR:000000276 ! tumor necrosis factor ligand superfamily member 6 isoform FasL
 is_a: PR:000018277 ! tumor necrosis factor ligand superfamily member 6 proteolytic cleavage product
+
+[Term]
+id: PR:000000617
+name: TGF-beta 1 isoform 1 latency associated peptide
+comment: Category=modification.
+is_a: PR:000018292 ! TGF-beta 1 proteolytic cleavage product
+is_a: PR:000025454 ! TGF-beta 1 isoform 1, signal peptide removed form
+is_a: PR:000037069 ! glycoprotein
 
 [Term]
 id: PR:000000668
@@ -621023,6 +621408,12 @@ relationship: has_gene_template SO:0001217 ! protein_coding_gene
 relationship: RO:0002353 GO:0006412 ! output of translation
 
 [Term]
+id: PR:000005738
+name: coatomer subunit gamma-2
+comment: Category=gene.
+is_a: PR:000049987 ! coatomer subunit gamma
+
+[Term]
 id: PR:000005739
 name: COP9 signalosome complex subunit 2
 comment: Category=gene.
@@ -626629,6 +627020,14 @@ relationship: has_gene_template SO:0001217 ! protein_coding_gene
 relationship: RO:0002353 GO:0006412 ! output of translation
 
 [Term]
+id: PR:000007452
+name: NADPH:adrenodoxin oxidoreductase, mitochondrial
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
 id: PR:000007457
 name: flap endonuclease 1
 comment: Category=gene.
@@ -627175,6 +627574,14 @@ relationship: RO:0002353 GO:0006412 ! output of translation
 [Term]
 id: PR:000007582
 name: fructosamine-3-kinase
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
+id: PR:000007583
+name: ketosamine-3-kinase
 comment: Category=gene.
 is_a: CHEBI:36080 ! protein
 relationship: has_gene_template SO:0001217 ! protein_coding_gene
@@ -629303,6 +629710,14 @@ relationship: RO:0002353 GO:0006412 ! output of translation
 [Term]
 id: PR:000008212
 name: glutathione peroxidase 3
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
+id: PR:000008213
+name: phospholipid hydroperoxide glutathione peroxidase GPX4
 comment: Category=gene.
 is_a: CHEBI:36080 ! protein
 relationship: has_gene_template SO:0001217 ! protein_coding_gene
@@ -631687,6 +632102,14 @@ relationship: has_gene_template SO:0001217 ! protein_coding_gene
 relationship: RO:0002353 GO:0006412 ! output of translation
 
 [Term]
+id: PR:000008961
+name: immunoglobulin heavy constant gamma 3
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
 id: PR:000008962
 name: immunoglobulin heavy constant gamma 4
 comment: Category=gene.
@@ -632521,6 +632944,14 @@ relationship: RO:0002353 GO:0006412 ! output of translation
 [Term]
 id: PR:000009166
 name: isovaleryl-CoA dehydrogenase, mitochondrial
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
+id: PR:000009167
+name: involucrin
 comment: Category=gene.
 is_a: CHEBI:36080 ! protein
 relationship: has_gene_template SO:0001217 ! protein_coding_gene
@@ -637439,6 +637870,14 @@ relationship: has_gene_template SO:0001217 ! protein_coding_gene
 relationship: RO:0002353 GO:0006412 ! output of translation
 
 [Term]
+id: PR:000010876
+name: myoferlin
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
 id: PR:000010878
 name: myomesin-1
 comment: Category=gene.
@@ -638469,6 +638908,14 @@ relationship: RO:0002353 GO:0006412 ! output of translation
 [Term]
 id: PR:000011216
 name: 60S ribosome subunit biogenesis protein NIP7
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
+id: PR:000011221
+name: protein NipSnap homolog 3A
 comment: Category=gene.
 is_a: CHEBI:36080 ! protein
 relationship: has_gene_template SO:0001217 ! protein_coding_gene
@@ -644047,6 +644494,12 @@ is_a: PR:000044782 ! pregnancy-specific beta-1-glycoprotein
 [Term]
 id: PR:000013355
 name: pregnancy-specific beta-1-glycoprotein 8
+comment: Category=gene.
+is_a: PR:000044782 ! pregnancy-specific beta-1-glycoprotein
+
+[Term]
+id: PR:000013356
+name: pregnancy-specific beta-1-glycoprotein 9
 comment: Category=gene.
 is_a: PR:000044782 ! pregnancy-specific beta-1-glycoprotein
 
@@ -653041,6 +653494,14 @@ relationship: RO:0002353 GO:0006412 ! output of translation
 [Term]
 id: PR:000016412
 name: transmembrane protein 132D
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
+id: PR:000016417
+name: transmembrane protein 173
 comment: Category=gene.
 is_a: CHEBI:36080 ! protein
 relationship: has_gene_template SO:0001217 ! protein_coding_gene
@@ -664624,6 +665085,15 @@ intersection_of: lacks_part SO:0000725 ! transit_peptide
 relationship: lacks_part SO:0000725 ! transit_peptide
 
 [Term]
+id: PR:000019870
+name: NADPH:adrenodoxin oxidoreductase, mitochondrial, transit peptide removed form
+comment: Category=modification.
+is_a: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
+intersection_of: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
+intersection_of: lacks_part SO:0000725 ! transit_peptide
+relationship: lacks_part SO:0000725 ! transit_peptide
+
+[Term]
 id: PR:000019874
 name: fibrinogen alpha chain, signal peptide removed form
 comment: Category=modification.
@@ -674321,6 +674791,15 @@ intersection_of: PR:000003096 ! vascular endothelial growth factor B
 intersection_of: RO:0002353 GO:0016485 ! output of protein processing
 
 [Term]
+id: PR:000025454
+name: TGF-beta 1 isoform 1, signal peptide removed form
+comment: Category=modification.
+is_a: PR:000000397 ! TGF-beta 1 isoform 1
+is_a: PR:000018291 ! TGF-beta 1, signal peptide removed form
+intersection_of: PR:000000397 ! TGF-beta 1 isoform 1
+intersection_of: lacks_part SO:0000418 ! signal_peptide
+
+[Term]
 id: PR:000025455
 name: CD2 molecule proteolytic cleavage product
 comment: Category=modification.
@@ -676178,6 +676657,14 @@ relationship: has_gene_template SO:0001217 ! protein_coding_gene
 relationship: RO:0002353 GO:0006412 ! output of translation
 
 [Term]
+id: PR:000029410
+name: dehydrogenase/reductase SDR family member 1
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
 id: PR:000029416
 name: DnaJ homolog subfamily B member 11
 comment: Category=gene.
@@ -677779,6 +678266,14 @@ relationship: has_gene_template SO:0001217 ! protein_coding_gene
 relationship: RO:0002353 GO:0006412 ! output of translation
 
 [Term]
+id: PR:000030287
+name: plasminogen receptor (KT)
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
 id: PR:000030295
 name: tetratricopeptide repeat protein 36
 comment: Category=gene.
@@ -678201,6 +678696,14 @@ relationship: RO:0002353 GO:0006412 ! output of translation
 [Term]
 id: PR:000030578
 name: signal peptide, CUB and EGF-like domain-containing protein 3
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
+id: PR:000030585
+name: iron-sulfur cluster assembly factor IBA57, mitochondrial
 comment: Category=gene.
 is_a: CHEBI:36080 ! protein
 relationship: has_gene_template SO:0001217 ! protein_coding_gene
@@ -682231,6 +682734,16 @@ is_a: PR:000029032 ! Mus musculus protein
 is_a: PR:000029585 ! lamina-associated polypeptide 2
 intersection_of: PR:000029585 ! lamina-associated polypeptide 2
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
+id: PR:000036526
+name: TGF-beta 1 isoform 1 latency associated peptide (human)
+comment: Category=organism-modification.
+is_a: PR:000000617 ! TGF-beta 1 isoform 1 latency associated peptide
+is_a: PR:000049430 ! transforming growth factor beta-1, signal peptide removed form (human)
+is_a: PR:P01137-1 ! transforming growth factor beta-1 isoform 1 (human)
+intersection_of: PR:000000617 ! TGF-beta 1 isoform 1 latency associated peptide
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
 id: PR:000036559
@@ -687599,6 +688112,15 @@ is_a: PR:Q6P4F2 ! ferredoxin-2, mitochondrial (human)
 intersection_of: PR:Q6P4F2 ! ferredoxin-2, mitochondrial (human)
 intersection_of: lacks_part SO:0000725 ! transit_peptide
 relationship: lacks_part SO:0000725 ! transit_peptide
+
+[Term]
+id: PR:000047395
+name: NADPH:adrenodoxin oxidoreductase, mitochondrial, transit peptide removed form (human)
+comment: Category=organism-modification.
+is_a: PR:000019870 ! NADPH:adrenodoxin oxidoreductase, mitochondrial, transit peptide removed form
+is_a: PR:P22570 ! NADPH:adrenodoxin oxidoreductase, mitochondrial (human)
+intersection_of: PR:P22570 ! NADPH:adrenodoxin oxidoreductase, mitochondrial (human)
+intersection_of: lacks_part SO:0000725 ! transit_peptide
 
 [Term]
 id: PR:000047397
@@ -696417,6 +696939,14 @@ comment: Category=family.
 is_a: PR:000030038 ! glutamate G-protein coupled receptor
 
 [Term]
+id: PR:000049987
+name: coatomer subunit gamma
+comment: Category=family.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
 id: PR:000049989
 name: glucagon-like receptor
 comment: Category=family.
@@ -697662,6 +698192,14 @@ relationship: has_gene_template SO:0001217 ! protein_coding_gene
 relationship: RO:0002353 GO:0006412 ! output of translation
 
 [Term]
+id: PR:000059893
+name: D-glutamate cyclase, mitochondrial
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
 id: PR:000059900
 name: ciliogenesis-associated TTC17-interacting protein
 comment: Category=gene.
@@ -698072,6 +698610,14 @@ relationship: RO:0002353 GO:0006412 ! output of translation
 [Term]
 id: PR:000060108
 name: protein C19orf12
+comment: Category=gene.
+is_a: CHEBI:36080 ! protein
+relationship: has_gene_template SO:0001217 ! protein_coding_gene
+relationship: RO:0002353 GO:0006412 ! output of translation
+
+[Term]
+id: PR:000060115
+name: CXXC motif containing zinc binding protein
 comment: Category=gene.
 is_a: CHEBI:36080 ! protein
 relationship: has_gene_template SO:0001217 ! protein_coding_gene
@@ -700477,6 +701023,15 @@ is_a: PR:000026602 ! NADPH-dependent quinone oxidoreductase VAT1, initiator meth
 is_a: PR:Q99536 ! NADPH-dependent quinone oxidoreductase VAT1 (human)
 intersection_of: PR:Q99536 ! NADPH-dependent quinone oxidoreductase VAT1 (human)
 intersection_of: lacks_part PR:000021937 ! initiator methionine
+
+[Term]
+id: PR:000062903
+name: pregnancy-specific beta-1-glycoprotein 9, signal peptide removed form (human)
+comment: Category=organism-modification.
+is_a: PR:Q00887 ! pregnancy-specific beta-1-glycoprotein 9 (human)
+intersection_of: PR:Q00887 ! pregnancy-specific beta-1-glycoprotein 9 (human)
+intersection_of: lacks_part SO:0000418 ! signal_peptide
+relationship: lacks_part SO:0000418 ! signal_peptide
 
 [Term]
 id: PR:000062939
@@ -714691,6 +715246,15 @@ intersection_of: PR:000011294 ! glycylpeptide N-tetradecanoyltransferase 2
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
+id: PR:O70325
+name: phospholipid hydroperoxide glutathione peroxidase GPX4 (mouse)
+comment: Category=organism-gene.
+is_a: PR:000008213 ! phospholipid hydroperoxide glutathione peroxidase GPX4
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000008213 ! phospholipid hydroperoxide glutathione peroxidase GPX4
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
 id: PR:O70326
 name: gremlin-1 (mouse)
 comment: Category=organism-gene.
@@ -719607,6 +720171,15 @@ intersection_of: PR:000000182 ! TGF-beta 1
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
+id: PR:P01137-1
+name: transforming growth factor beta-1 isoform 1 (human)
+comment: Category=organism-sequence.
+is_a: PR:000000397 ! TGF-beta 1 isoform 1
+is_a: PR:P01137 ! transforming growth factor beta-1 (human)
+intersection_of: PR:000000397 ! TGF-beta 1 isoform 1
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
 id: PR:P01138
 name: beta-nerve growth factor (human)
 comment: Category=organism-gene.
@@ -720141,6 +720714,15 @@ comment: Category=organism-gene.
 is_a: PR:000008960 ! immunoglobulin heavy constant gamma 2
 is_a: PR:000029067 ! Homo sapiens protein
 intersection_of: PR:000008960 ! immunoglobulin heavy constant gamma 2
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
+id: PR:P01860
+name: immunoglobulin heavy constant gamma 3 (human)
+comment: Category=organism-gene.
+is_a: PR:000008961 ! immunoglobulin heavy constant gamma 3
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000008961 ! immunoglobulin heavy constant gamma 3
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
@@ -721092,6 +721674,15 @@ comment: Category=organism-gene.
 is_a: PR:000000182 ! TGF-beta 1
 is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000000182 ! TGF-beta 1
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
+id: PR:P04202-1
+name: transforming growth factor beta-1 isoform 1 (mouse)
+comment: Category=organism-sequence.
+is_a: PR:000000397 ! TGF-beta 1 isoform 1
+is_a: PR:P04202 ! transforming growth factor beta-1 proprotein (mouse)
+intersection_of: PR:000000397 ! TGF-beta 1 isoform 1
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
@@ -722841,6 +723432,15 @@ comment: Category=organism-gene.
 is_a: PR:000004919 ! carbonic anhydrase 3
 is_a: PR:000029067 ! Homo sapiens protein
 intersection_of: PR:000004919 ! carbonic anhydrase 3
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
+id: PR:P07476
+name: involucrin (human)
+comment: Category=organism-gene.
+is_a: PR:000009167 ! involucrin
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000009167 ! involucrin
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
@@ -731854,6 +732454,15 @@ intersection_of: PR:000015573 ! cornifin-B
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
+id: PR:P22570
+name: NADPH:adrenodoxin oxidoreductase, mitochondrial (human)
+comment: Category=organism-gene.
+is_a: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
 id: PR:P22607
 name: fibroblast growth factor receptor 3 (human)
 comment: Category=organism-gene.
@@ -737489,6 +738098,15 @@ intersection_of: PR:000008077 ! GMP reductase 1
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
+id: PR:P36969
+name: phospholipid hydroperoxide glutathione peroxidase GPX4 (human)
+comment: Category=organism-gene.
+is_a: PR:000008213 ! phospholipid hydroperoxide glutathione peroxidase GPX4
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000008213 ! phospholipid hydroperoxide glutathione peroxidase GPX4
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
 id: PR:P36980
 name: complement factor H-related protein 2 (human)
 comment: Category=organism-gene.
@@ -741003,6 +741621,15 @@ comment: Category=organism-gene.
 is_a: PR:000004430 ! transcription factor ATOH1
 is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000004430 ! transcription factor ATOH1
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
+id: PR:P48997
+name: involucrin (mouse)
+comment: Category=organism-gene.
+is_a: PR:000009167 ! involucrin
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000009167 ! involucrin
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
@@ -751647,6 +752274,15 @@ intersection_of: PR:000010803 ! myosin-binding protein C, slow-type
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
+id: PR:Q00887
+name: pregnancy-specific beta-1-glycoprotein 9 (human)
+comment: Category=organism-gene.
+is_a: PR:000013356 ! pregnancy-specific beta-1-glycoprotein 9
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000013356 ! pregnancy-specific beta-1-glycoprotein 9
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
 id: PR:Q00888
 name: pregnancy-specific beta-1-glycoprotein 4 (human)
 comment: Category=organism-gene.
@@ -760706,6 +761342,15 @@ intersection_of: PR:000008642 ! Rho GTPase-activating protein 45
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
+id: PR:Q3TBT3
+name: stimulator of interferon genes protein (mouse)
+comment: Category=organism-gene.
+is_a: PR:000016417 ! transmembrane protein 173
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000016417 ! transmembrane protein 173
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
 id: PR:Q3TBW2
 name: large ribosomal subunit protein uL10m (mouse)
 comment: Category=organism-gene.
@@ -764567,6 +765212,15 @@ intersection_of: PR:000012528 ! Na(+)/H(+) exchange regulatory cofactor NHE-RF3
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
+id: PR:Q5T440
+name: iron-sulfur cluster assembly factor IBA57, mitochondrial (human)
+comment: Category=organism-gene.
+is_a: PR:000029067 ! Homo sapiens protein
+is_a: PR:000030585 ! iron-sulfur cluster assembly factor IBA57, mitochondrial
+intersection_of: PR:000030585 ! iron-sulfur cluster assembly factor IBA57, mitochondrial
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
 id: PR:Q5T447
 name: E3 ubiquitin-protein ligase HECTD3 (human)
 comment: Category=organism-gene.
@@ -766922,6 +767576,15 @@ comment: Category=organism-gene.
 is_a: PR:000007636 ! forkhead box protein N1
 is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000007636 ! forkhead box protein N1
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
+id: PR:Q61578
+name: NADPH:adrenodoxin oxidoreductase, mitochondrial (mouse)
+comment: Category=organism-gene.
+is_a: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000007452 ! NADPH:adrenodoxin oxidoreductase, mitochondrial
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
@@ -769352,6 +770015,15 @@ comment: Category=organism-gene.
 is_a: PR:000011255 ! neuroligin-2
 is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000011255 ! neuroligin-2
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
+id: PR:Q69ZN7
+name: myoferlin (mouse)
+comment: Category=organism-gene.
+is_a: PR:000010876 ! myoferlin
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000010876 ! myoferlin
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
@@ -774446,6 +775118,15 @@ intersection_of: PR:000029617 ! LysM and putative peptidoglycan-binding domain-c
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
+id: PR:Q7Z3D6
+name: D-glutamate cyclase, mitochondrial (human)
+comment: Category=organism-gene.
+is_a: PR:000029067 ! Homo sapiens protein
+is_a: PR:000059893 ! D-glutamate cyclase, mitochondrial
+intersection_of: PR:000059893 ! D-glutamate cyclase, mitochondrial
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
 id: PR:Q7Z408
 name: CUB and sushi domain-containing protein 2 (human)
 comment: Category=organism-gene.
@@ -777046,6 +777727,15 @@ intersection_of: PR:000032571 ! CST complex subunit TEN1
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
+id: PR:Q86WV6
+name: stimulator of interferon genes protein (human)
+comment: Category=organism-gene.
+is_a: PR:000016417 ! transmembrane protein 173
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000016417 ! transmembrane protein 173
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
 id: PR:Q86X76
 name: deaminated glutathione amidase (human)
 comment: Category=organism-gene.
@@ -778045,6 +778735,15 @@ intersection_of: PR:000010983 ! N-acyl-phosphatidylethanolamine-hydrolyzing phos
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
+id: PR:Q8BH86
+name: D-glutamate cyclase, mitochondrial (mouse)
+comment: Category=organism-gene.
+is_a: PR:000029032 ! Mus musculus protein
+is_a: PR:000059893 ! D-glutamate cyclase, mitochondrial
+intersection_of: PR:000059893 ! D-glutamate cyclase, mitochondrial
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
 id: PR:Q8BH95
 name: enoyl-CoA hydratase, mitochondrial (mouse)
 comment: Category=organism-gene.
@@ -778141,6 +778840,15 @@ comment: Category=organism-gene.
 is_a: PR:000011421 ! nardilysin
 is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000011421 ! nardilysin
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
+id: PR:Q8BHG2
+name: CXXC motif containing zinc binding protein (mouse)
+comment: Category=organism-gene.
+is_a: PR:000029032 ! Mus musculus protein
+is_a: PR:000060115 ! CXXC motif containing zinc binding protein
+intersection_of: PR:000060115 ! CXXC motif containing zinc binding protein
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
@@ -781357,6 +782065,15 @@ intersection_of: PR:000012956 ! podocalyxin-like protein 2
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
+id: PR:Q8CAK1
+name: iron-sulfur cluster assembly factor IBA57, mitochondrial (mouse)
+comment: Category=organism-gene.
+is_a: PR:000029032 ! Mus musculus protein
+is_a: PR:000030585 ! iron-sulfur cluster assembly factor IBA57, mitochondrial
+intersection_of: PR:000030585 ! iron-sulfur cluster assembly factor IBA57, mitochondrial
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
 id: PR:Q8CAL5
 name: glypican-5 (mouse)
 comment: Category=organism-gene.
@@ -784303,6 +785020,15 @@ comment: Category=organism-gene.
 is_a: PR:000010468 ! ER membrane protein complex subunit 5
 is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000010468 ! ER membrane protein complex subunit 5
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
+id: PR:Q8K274
+name: ketosamine-3-kinase (mouse)
+comment: Category=organism-gene.
+is_a: PR:000007583 ! ketosamine-3-kinase
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000007583 ! ketosamine-3-kinase
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
@@ -797406,6 +798132,15 @@ intersection_of: PR:000014641 ! sentrin-specific protease 8
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
+id: PR:Q96LJ7
+name: dehydrogenase/reductase SDR family member 1 (human)
+comment: Category=organism-gene.
+is_a: PR:000029067 ! Homo sapiens protein
+is_a: PR:000029410 ! dehydrogenase/reductase SDR family member 1
+intersection_of: PR:000029410 ! dehydrogenase/reductase SDR family member 1
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
 id: PR:Q96LL9
 name: DnaJ homolog subfamily C member 30, mitochondrial (human)
 comment: Category=organism-gene.
@@ -799831,6 +800566,15 @@ comment: Category=organism-gene.
 is_a: PR:000029032 ! Mus musculus protein
 is_a: PR:000029416 ! DnaJ homolog subfamily B member 11
 intersection_of: PR:000029416 ! DnaJ homolog subfamily B member 11
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
+id: PR:Q99L04
+name: dehydrogenase/reductase SDR family member 1 (mouse)
+comment: Category=organism-gene.
+is_a: PR:000029032 ! Mus musculus protein
+is_a: PR:000029410 ! dehydrogenase/reductase SDR family member 1
+intersection_of: PR:000029410 ! dehydrogenase/reductase SDR family member 1
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
@@ -803326,6 +804070,15 @@ intersection_of: PR:000031518 ! phospholipase A2 inhibitor and Ly6/PLAUR domain-
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
+id: PR:Q9CQE1
+name: protein NipSnap homolog 3B (mouse)
+comment: Category=organism-gene.
+is_a: PR:000011221 ! protein NipSnap homolog 3A
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000011221 ! protein NipSnap homolog 3A
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
 id: PR:Q9CQE5
 name: regulator of G-protein signaling 10 (mouse)
 comment: Category=organism-gene.
@@ -805969,6 +806722,15 @@ comment: Category=organism-gene.
 is_a: PR:000029032 ! Mus musculus protein
 is_a: PR:000030218 ! calaxin
 intersection_of: PR:000030218 ! calaxin
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
+id: PR:Q9D3P8
+name: plasminogen receptor (KT) (mouse)
+comment: Category=organism-gene.
+is_a: PR:000029032 ! Mus musculus protein
+is_a: PR:000030287 ! plasminogen receptor (KT)
+intersection_of: PR:000030287 ! plasminogen receptor (KT)
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
@@ -811505,6 +812267,15 @@ intersection_of: PR:000017028 ! uridine-cytidine kinase 1
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
+id: PR:Q9HA64
+name: ketosamine-3-kinase (human)
+comment: Category=organism-gene.
+is_a: PR:000007583 ! ketosamine-3-kinase
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000007583 ! ketosamine-3-kinase
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
 id: PR:Q9HA65
 name: TBC1 domain family member 17 (human)
 comment: Category=organism-gene.
@@ -811772,6 +812543,15 @@ comment: Category=organism-gene.
 is_a: PR:000029067 ! Homo sapiens protein
 is_a: PR:000029611 ! leucine-rich repeat and transmembrane domain-containing protein 1
 intersection_of: PR:000029611 ! leucine-rich repeat and transmembrane domain-containing protein 1
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
+id: PR:Q9HBL7
+name: plasminogen receptor (KT) (human)
+comment: Category=organism-gene.
+is_a: PR:000029067 ! Homo sapiens protein
+is_a: PR:000030287 ! plasminogen receptor (KT)
+intersection_of: PR:000030287 ! plasminogen receptor (KT)
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
@@ -815789,6 +816569,15 @@ intersection_of: PR:000030819 ! glucose-induced degradation protein 8 homolog
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
+id: PR:Q9NWV4
+name: CXXC motif containing zinc binding protein (human)
+comment: Category=organism-gene.
+is_a: PR:000029067 ! Homo sapiens protein
+is_a: PR:000060115 ! CXXC motif containing zinc binding protein
+intersection_of: PR:000060115 ! CXXC motif containing zinc binding protein
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
 id: PR:Q9NWV8
 name: BRISC and BRCA1-A complex member 1 (human)
 comment: Category=organism-gene.
@@ -816434,6 +817223,15 @@ comment: Category=organism-gene.
 is_a: PR:000010203 ! methionine adenosyltransferase 2 subunit beta
 is_a: PR:000029067 ! Homo sapiens protein
 intersection_of: PR:000010203 ! methionine adenosyltransferase 2 subunit beta
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
+id: PR:Q9NZM1
+name: myoferlin (human)
+comment: Category=organism-gene.
+is_a: PR:000010876 ! myoferlin
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000010876 ! myoferlin
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
@@ -817487,6 +818285,15 @@ comment: Category=organism-gene.
 is_a: PR:000013666 ! E3 ubiquitin-protein ligase RAD18
 is_a: PR:000029032 ! Mus musculus protein
 intersection_of: PR:000013666 ! E3 ubiquitin-protein ligase RAD18
+intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
+
+[Term]
+id: PR:Q9QXK3
+name: coatomer subunit gamma-2 (mouse)
+comment: Category=organism-gene.
+is_a: PR:000005738 ! coatomer subunit gamma-2
+is_a: PR:000029032 ! Mus musculus protein
+intersection_of: PR:000005738 ! coatomer subunit gamma-2
 intersection_of: RO:0002162 NCBITaxon:10090 ! in taxon Mus musculus
 
 [Term]
@@ -819257,6 +820064,15 @@ intersection_of: PR:000014431 ! SUMO-activating enzyme subunit 1
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
+id: PR:Q9UBF2
+name: coatomer subunit gamma-2 (human)
+comment: Category=organism-gene.
+is_a: PR:000005738 ! coatomer subunit gamma-2
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000005738 ! coatomer subunit gamma-2
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
 id: PR:Q9UBG0
 name: C-type mannose receptor 2 (human)
 comment: Category=organism-gene.
@@ -819767,6 +820583,15 @@ comment: Category=organism-gene.
 is_a: PR:000029067 ! Homo sapiens protein
 is_a: PR:000031165 ! DnaJ homolog subfamily C member 5B
 intersection_of: PR:000031165 ! DnaJ homolog subfamily C member 5B
+intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
+
+[Term]
+id: PR:Q9UFN0
+name: protein NipSnap homolog 3A (human)
+comment: Category=organism-gene.
+is_a: PR:000011221 ! protein NipSnap homolog 3A
+is_a: PR:000029067 ! Homo sapiens protein
+intersection_of: PR:000011221 ! protein NipSnap homolog 3A
 intersection_of: RO:0002162 NCBITaxon:9606 ! in taxon Homo sapiens
 
 [Term]
