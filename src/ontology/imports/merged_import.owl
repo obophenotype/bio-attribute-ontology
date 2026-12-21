@@ -26045,7 +26045,9 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000363>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000364>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000365>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000372>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000397>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000547>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000617>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000668>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000673>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000674>))
@@ -34335,6 +34337,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PR_000025438>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000025439>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000025440>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000025443>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000025454>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000025455>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000025457>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000025458>))
@@ -35322,6 +35325,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PR_000036509>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000036522>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000036524>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000036525>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000036526>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000036559>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000036602>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000036615>))
@@ -39480,6 +39484,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PR_P01132>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P01133>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P01135>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P01137>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_P01137-1>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P01138>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P01139>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P01148>))
@@ -39647,6 +39652,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PR_P04183>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P04186>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P04196>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P04202>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_P04202-1>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P04216>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P04217>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_P04233>))
@@ -265333,6 +265339,12 @@ AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_000000372> "
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000000372> "SMAD family member 5")
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000000372> <http://purl.obolibrary.org/obo/PR_000000038>)
 
+# Class: <http://purl.obolibrary.org/obo/PR_000000397> (TGF-beta 1 isoform 1)
+
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_000000397> "Category=sequence.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000000397> "TGF-beta 1 isoform 1")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000000397> <http://purl.obolibrary.org/obo/PR_000000182>)
+
 # Class: <http://purl.obolibrary.org/obo/PR_000000547> (tumor necrosis factor ligand superfamily member 6 isoform FasL soluble form)
 
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_000000547> "Category=modification.")
@@ -265340,6 +265352,15 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000000547> "tu
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000000547> <http://purl.obolibrary.org/obo/PR_000000276>)
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000000547> <http://purl.obolibrary.org/obo/PR_000018277>)
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000000547> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0016485>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000000617> (TGF-beta 1 isoform 1 latency associated peptide)
+
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_000000617> "Category=modification.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000000617> "TGF-beta 1 isoform 1 latency associated peptide")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000000617> <http://purl.obolibrary.org/obo/PR_000018292>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000000617> <http://purl.obolibrary.org/obo/PR_000025454>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000000617> <http://purl.obolibrary.org/obo/PR_000037069>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000000617> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0016485>))
 
 # Class: <http://purl.obolibrary.org/obo/PR_000000668> (calcium-activated calmodulin-binding potassium channel alpha subunit)
 
@@ -319424,6 +319445,15 @@ SubClassOf(<http://purl.obolibrary.org/obo/PR_000025443> <http://purl.obolibrary
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000025443> <http://purl.obolibrary.org/obo/PR_000018264>)
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000025443> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0016485>))
 
+# Class: <http://purl.obolibrary.org/obo/PR_000025454> (TGF-beta 1 isoform 1, signal peptide removed form)
+
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_000025454> "Category=modification.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000025454> "TGF-beta 1 isoform 1, signal peptide removed form")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000025454> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000000397> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/SO_0000418>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000025454> <http://purl.obolibrary.org/obo/PR_000000397>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000025454> <http://purl.obolibrary.org/obo/PR_000018291>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000025454> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/SO_0000418>))
+
 # Class: <http://purl.obolibrary.org/obo/PR_000025455> (CD2 molecule proteolytic cleavage product)
 
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_000025455> "Category=modification.")
@@ -325811,6 +325841,16 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000036525> ObjectIntersecti
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000036525> <http://purl.obolibrary.org/obo/PR_000029032>)
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000036525> <http://purl.obolibrary.org/obo/PR_000029585>)
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000036525> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_10090>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000036526> (TGF-beta 1 isoform 1 latency associated peptide (human))
+
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_000036526> "Category=organism-modification.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000036526> "TGF-beta 1 isoform 1 latency associated peptide (human)")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000036526> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000000617> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000036526> <http://purl.obolibrary.org/obo/PR_000000617>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000036526> <http://purl.obolibrary.org/obo/PR_000049430>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000036526> <http://purl.obolibrary.org/obo/PR_P01137-1>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000036526> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_9606>))
 
 # Class: <http://purl.obolibrary.org/obo/PR_000036559> (GNAS gene translation product (mouse))
 
@@ -363676,6 +363716,15 @@ SubClassOf(<http://purl.obolibrary.org/obo/PR_P01137> <http://purl.obolibrary.or
 SubClassOf(<http://purl.obolibrary.org/obo/PR_P01137> <http://purl.obolibrary.org/obo/PR_000029067>)
 SubClassOf(<http://purl.obolibrary.org/obo/PR_P01137> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_9606>))
 
+# Class: <http://purl.obolibrary.org/obo/PR_P01137-1> (transforming growth factor beta-1 isoform 1 (human))
+
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_P01137-1> "Category=organism-sequence.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_P01137-1> "transforming growth factor beta-1 isoform 1 (human)")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_P01137-1> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000000397> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_P01137-1> <http://purl.obolibrary.org/obo/PR_000000397>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_P01137-1> <http://purl.obolibrary.org/obo/PR_P01137>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_P01137-1> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_9606>))
+
 # Class: <http://purl.obolibrary.org/obo/PR_P01138> (beta-nerve growth factor (human))
 
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_P01138> "Category=organism-gene.")
@@ -365174,6 +365223,15 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/PR_P04202> ObjectIntersectionO
 SubClassOf(<http://purl.obolibrary.org/obo/PR_P04202> <http://purl.obolibrary.org/obo/PR_000000182>)
 SubClassOf(<http://purl.obolibrary.org/obo/PR_P04202> <http://purl.obolibrary.org/obo/PR_000029032>)
 SubClassOf(<http://purl.obolibrary.org/obo/PR_P04202> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_10090>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_P04202-1> (transforming growth factor beta-1 isoform 1 (mouse))
+
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_P04202-1> "Category=organism-sequence.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_P04202-1> "transforming growth factor beta-1 isoform 1 (mouse)")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_P04202-1> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000000397> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_10090>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_P04202-1> <http://purl.obolibrary.org/obo/PR_000000397>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_P04202-1> <http://purl.obolibrary.org/obo/PR_P04202>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_P04202-1> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_10090>))
 
 # Class: <http://purl.obolibrary.org/obo/PR_P04216> (Thy-1 membrane glycoprotein (human))
 
