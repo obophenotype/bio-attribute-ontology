@@ -53,6 +53,12 @@ Instructions for AI agents editing OBA. Human-facing workflows are in `docs/edit
 - **Refreshing the merged import** (`make refresh-merged`, needs ~36 GB for ROBOT): regenerate `definitions.owl` first, then delete `tmp/all_pattern_terms.txt` and `tmp/seed.txt`. The seed is built from those files, and a stale copy silently leaves out the new fillers.
 - After a run, restore files the test rebuilt but you did not mean to change (`src/ontology/reports/*`, `components/obsoletes.owl` version bumps) before committing.
 
+## Pipelines
+
+- Every pipeline is a target in `src/ontology/Makefile` or `src/ontology/oba.Makefile`. Never put a shell sequence, script call or `gh` line in docs or instructions that replaces a make target. If a step is missing, add a target to `oba.Makefile` and point the docs at it.
+- Every target in `oba.Makefile` meant to be run by users is listed in `make help` (the `help` recipe in `oba.Makefile`, which prints the ODK help first). Add the line in the same change as the target.
+- Never edit `src/ontology/Makefile`: `update_repo` regenerates it. Extend it from `oba.Makefile`.
+
 ## Editing files
 
 - Some files use CRLF line endings (e.g. `oba-efo.sssom.tsv`). Edit in binary mode or with an editor that preserves them, and check `git diff --stat` before committing: a one-line change must not become a whole-file diff.
