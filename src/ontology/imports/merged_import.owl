@@ -30759,6 +30759,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PR_000013352>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000013353>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000013354>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000013355>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000013356>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000013360>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000013361>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000013362>))
@@ -37389,6 +37390,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PR_000062872>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000062876>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000062890>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000062892>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000062903>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000062939>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000062945>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000062953>))
@@ -43057,6 +43059,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PR_Q00731>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_Q00780>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_Q00796>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_Q00872>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_Q00887>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_Q00888>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_Q00889>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_Q00899>))
@@ -293637,6 +293640,12 @@ AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_000013355> "
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000013355> "pregnancy-specific beta-1-glycoprotein 8")
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000013355> <http://purl.obolibrary.org/obo/PR_000044782>)
 
+# Class: <http://purl.obolibrary.org/obo/PR_000013356> (pregnancy-specific beta-1-glycoprotein 9)
+
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_000013356> "Category=gene.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000013356> "pregnancy-specific beta-1-glycoprotein 9")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000013356> <http://purl.obolibrary.org/obo/PR_000044782>)
+
 # Class: <http://purl.obolibrary.org/obo/PR_000013360> (proteasome subunit alpha type-1)
 
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_000013360> "Category=gene.")
@@ -344572,6 +344581,15 @@ SubClassOf(<http://purl.obolibrary.org/obo/PR_000062892> <http://purl.obolibrary
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000062892> <http://purl.obolibrary.org/obo/PR_Q99536>)
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000062892> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_9606>))
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000062892> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/PR_000021937>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000062903> (pregnancy-specific beta-1-glycoprotein 9, signal peptide removed form (human))
+
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_000062903> "Category=organism-modification.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000062903> "pregnancy-specific beta-1-glycoprotein 9, signal peptide removed form (human)")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000062903> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_Q00887> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/SO_0000418>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000062903> <http://purl.obolibrary.org/obo/PR_Q00887>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000062903> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_9606>))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000062903> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/SO_0000418>))
 
 # Class: <http://purl.obolibrary.org/obo/PR_000062939> (COMM domain-containing protein 9, initiator methionine removed form (human))
 
@@ -395835,6 +395853,15 @@ EquivalentClasses(<http://purl.obolibrary.org/obo/PR_Q00872> ObjectIntersectionO
 SubClassOf(<http://purl.obolibrary.org/obo/PR_Q00872> <http://purl.obolibrary.org/obo/PR_000010803>)
 SubClassOf(<http://purl.obolibrary.org/obo/PR_Q00872> <http://purl.obolibrary.org/obo/PR_000029067>)
 SubClassOf(<http://purl.obolibrary.org/obo/PR_Q00872> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_9606>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_Q00887> (pregnancy-specific beta-1-glycoprotein 9 (human))
+
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PR_Q00887> "Category=organism-gene.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_Q00887> "pregnancy-specific beta-1-glycoprotein 9 (human)")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_Q00887> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000013356> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_9606>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_Q00887> <http://purl.obolibrary.org/obo/PR_000013356>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_Q00887> <http://purl.obolibrary.org/obo/PR_000029067>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_Q00887> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_9606>))
 
 # Class: <http://purl.obolibrary.org/obo/PR_Q00888> (pregnancy-specific beta-1-glycoprotein 4 (human))
 
