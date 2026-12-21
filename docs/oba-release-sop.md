@@ -4,11 +4,6 @@ Release Workflow for the Ontology of Biological Attributes (OBA)
 
 See the OBA-specific [ODK release workflow document.](odk-workflows/ReleaseWorkflow.md)
 
-OBA differs from it in one place: `src/ontology/reports/release-diff.md` (the diff against the previous release, made by `make prepare_release`) is not committed. It is ignored by git and attached to the GitHub release as an asset, together with the release files:
+OBA differs from it in one place: `src/ontology/reports/release-diff.md` (the diff against the previous release, made by `make prepare_release`) is not committed. Create the GitHub release with `sh run.sh make public_release` in `src/ontology`, after the release PR is merged and in the same checkout where `prepare_release` ran. It creates a draft release with the release files and `release-diff.md` attached; check it and publish it on GitHub.
 
-```
-gh release create vYYYY-MM-DD --repo obophenotype/bio-attribute-ontology --target master --title 'YYYY-MM-DD Release' --generate-notes \
-  oba.owl oba.obo oba.json oba-base.owl oba-base.obo oba-base.json \
-  oba-basic.owl oba-basic.obo oba-basic.json oba-full.owl oba-full.obo oba-full.json \
-  src/ontology/reports/release-diff.md
-```
+`run.sh` passes your GitHub token (`GH_TOKEN`) into the container. The tag is `v` plus today's date, so if you run it on a later day than the release, pass the release date: `sh run.sh make public_release VERSION=YYYY-MM-DD`.
