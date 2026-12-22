@@ -130,15 +130,11 @@ $(ONT)-full.owl: $(SRC) $(OTHER_SRC)
 ### GH Release ############
 ###########################
 
-# Remove this, this was added to ODK!
-RELEASE_ASSETS_AFTER_RELEASE=$(foreach n,$(RELEASE_ASSETS), ../../$(n))
-GHVERSION=v$(VERSION)
-
-.PHONY: public_release
-public_release:
-	@test $(GHVERSION)
-	ls -alt $(RELEASE_ASSETS_AFTER_RELEASE)
-	gh release create $(GHVERSION) --title "$(VERSION) Release" --draft $(RELEASE_ASSETS_AFTER_RELEASE) --generate-notes
+# ODK's public_release (Makefile) uploads $(RELEASE_ASSETS_AFTER_RELEASE) to a
+# draft GitHub release. release-diff.md is not committed (see .gitignore), so
+# it goes on the release as an asset. Run public_release in the checkout where
+# prepare_release ran: most release files and the diff are not in git.
+RELEASE_ASSETS_AFTER_RELEASE += $(REPORTDIR)/release-diff.md
 
 ##################################
 ### Custom QC checks #############
@@ -408,14 +404,27 @@ base_unsat:
 ##### Utilities ###################
 ##################################
 
+# ODK v1.6 defines help with a single colon, so this recipe replaces it (make
+# prints an "overriding recipe" warning). It prints ODK's own text ($$data)
+# first, so the ODK part stays current after update_repo. Every target in this
+# file that is meant to be run by users must be listed here.
 .PHONY: help
 help:
 	@echo "$$data"
-	echo "* prepare_oba_alignment:			Prepare all files needed for Running the OBA alignment pipeline"
-	echo "* oba_reports:					Generate some OBA specific reports"
-	echo "* documentation:					Generate OBA-specific dynamic documentation"
-	echo "* oak_diff:						Generate some OBA specific reports"
-	echo "* oak_match:						Run a bunch of standard OAK matching tasks"
-	echo "* phenotype_mappings:				Recreate the OBA Phenotype mappings"
+	@echo "OBA commands (oba.Makefile):"
+	@echo "* public_release:	Create a draft GitHub release with the release files and reports/release-diff.md. Run it after prepare_release, in the same checkout."
+	@echo "* dependencies:		Install the Python tools (oaklib, sssom) used by the OBA pipelines"
+	@echo "* check_pattern_tsvs:	Check the pattern TSVs for duplicate IDs and pattern variables without a column (part of test)"
+	@echo "* validate_dosdp_patterns:	Validate the DOSDP pattern files (part of test)"
+	@echo "* check_unlabelled_imports:	Check imports/merged_import.owl for unlabelled external classes (part of test)"
+	@echo "* check_children_oba:	Check that every labelled OBA term is under 'biological attribute' (part of test)"
+	@echo "* prepare_oba_alignment:	Prepare all files needed for running the OBA alignment pipeline"
+	@echo "* oba_reports:		Generate the OBA PATO and grouping reports"
+	@echo "* documentation:		Generate the OBA metrics pages in docs/"
+	@echo "* oak_diff:		Compare OBA with VT through the OBA-VT mappings (reports/oba-vt-diff-simple.yaml)"
+	@echo "* oak_match:		Run the standard OAK matching tasks (IMPC traits, lexmatch against VT and EFO)"
+	@echo "* protein-matches:	Match the protein list in curation/ against PR, OBA, Gilda and BioPortal"
+	@echo "* phenotype_mappings:	Recreate the OBA phenotype mappings"
+	@echo "* base_unsat:		Explain up to 10 unsatisfiable classes in the merged mirror plus the HP, MP, ZP and XPO bases (tmp/base_unsat.md)"
 
 
